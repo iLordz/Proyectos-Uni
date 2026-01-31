@@ -1,0 +1,2 @@
+C:\Users\Desarrollo2023\Documents\Visual Studio 2019\5°B\CapasInventario\WebInventarioCapas\obj\Debug\WebInventarioCapas.csprojAssemblyReference.cache
+C:\Users\Desarrollo2023\Documents\Visual Studio 2019\5°B\CapasInventario\WebInventarioCapas\obj\Debug\WebInventarioCapas.csproj.CoreCompileInputs.cache

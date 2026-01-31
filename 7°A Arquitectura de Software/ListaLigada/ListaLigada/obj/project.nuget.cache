@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "w0LeW3ZIqVc/ncN5DlDc/gXxST9QoFVKPdMc+EvbQdFuYtgu5lKQ+g49tyZYtPSG0n6Y+MvYsfsZpf2hSJV+UA==",
+  "success": false,
+  "projectFilePath": "E:\\7°A Arquitectura de Software\\ListaLigada\\ListaLigada\\ListaLigada.csproj",
+  "expectedPackageFiles": [],
+  "logs": [
+    {
+      "code": "NU1105",
+      "level": "Error",
+      "message": "Unable to read project information for 'ListaLigada': Invalid framework identifier ''."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.29123.88
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebMVCDetalles2", "WebMVCDetalles2.csproj", "{8BAD1DBF-07A4-497E-9DBF-C918036196FE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClassModeloPrueba", "..\ClassModeloPrueba\ClassModeloPrueba.csproj", "{AB34F088-F7D9-4643-971E-2DF7776BCA82}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8BAD1DBF-07A4-497E-9DBF-C918036196FE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8BAD1DBF-07A4-497E-9DBF-C918036196FE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8BAD1DBF-07A4-497E-9DBF-C918036196FE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8BAD1DBF-07A4-497E-9DBF-C918036196FE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AB34F088-F7D9-4643-971E-2DF7776BCA82}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AB34F088-F7D9-4643-971E-2DF7776BCA82}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AB34F088-F7D9-4643-971E-2DF7776BCA82}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AB34F088-F7D9-4643-971E-2DF7776BCA82}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0B2F49C7-EBF7-4751-8E84-B283E3F10934}
+	EndGlobalSection
+EndGlobal

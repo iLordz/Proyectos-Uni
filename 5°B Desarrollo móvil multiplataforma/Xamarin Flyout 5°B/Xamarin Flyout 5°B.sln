@@ -1,0 +1,83 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.32228.343
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Xamarin Flyout 5°B.Android", "Xamarin Flyout 5°B\Xamarin Flyout 5°B.Android\Xamarin Flyout 5°B.Android.csproj", "{1034B944-58AE-4BB2-93F1-6252DE603F24}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Xamarin Flyout 5°B.iOS", "Xamarin Flyout 5°B\Xamarin Flyout 5°B.iOS\Xamarin Flyout 5°B.iOS.csproj", "{922CF106-ECF0-4296-A26B-2527FC55E370}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Xamarin Flyout 5°B", "Xamarin Flyout 5°B\Xamarin Flyout 5°B\Xamarin Flyout 5°B.csproj", "{468636B4-321C-44BF-BE1B-0A092FFC16FB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|iPhone = Debug|iPhone
+		Debug|iPhoneSimulator = Debug|iPhoneSimulator
+		Release|Any CPU = Release|Any CPU
+		Release|iPhone = Release|iPhone
+		Release|iPhoneSimulator = Release|iPhoneSimulator
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1034B944-58AE-4BB2-93F1-6252DE603F24}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1034B944-58AE-4BB2-93F1-6252DE603F24}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1034B944-58AE-4BB2-93F1-6252DE603F24}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{1034B944-58AE-4BB2-93F1-6252DE603F24}.Debug|iPhone.ActiveCfg = Debug|Any CPU
+		{1034B944-58AE-4BB2-93F1-6252DE603F24}.Debug|iPhone.Build.0 = Debug|Any CPU
+		{1034B944-58AE-4BB2-93F1-6252DE603F24}.Debug|iPhone.Deploy.0 = Debug|Any CPU
+		{1034B944-58AE-4BB2-93F1-6252DE603F24}.Debug|iPhoneSimulator.ActiveCfg = Debug|Any CPU
+		{1034B944-58AE-4BB2-93F1-6252DE603F24}.Debug|iPhoneSimulator.Build.0 = Debug|Any CPU
+		{1034B944-58AE-4BB2-93F1-6252DE603F24}.Debug|iPhoneSimulator.Deploy.0 = Debug|Any CPU
+		{1034B944-58AE-4BB2-93F1-6252DE603F24}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1034B944-58AE-4BB2-93F1-6252DE603F24}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1034B944-58AE-4BB2-93F1-6252DE603F24}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{1034B944-58AE-4BB2-93F1-6252DE603F24}.Release|iPhone.ActiveCfg = Release|Any CPU
+		{1034B944-58AE-4BB2-93F1-6252DE603F24}.Release|iPhone.Build.0 = Release|Any CPU
+		{1034B944-58AE-4BB2-93F1-6252DE603F24}.Release|iPhone.Deploy.0 = Release|Any CPU
+		{1034B944-58AE-4BB2-93F1-6252DE603F24}.Release|iPhoneSimulator.ActiveCfg = Release|Any CPU
+		{1034B944-58AE-4BB2-93F1-6252DE603F24}.Release|iPhoneSimulator.Build.0 = Release|Any CPU
+		{1034B944-58AE-4BB2-93F1-6252DE603F24}.Release|iPhoneSimulator.Deploy.0 = Release|Any CPU
+		{922CF106-ECF0-4296-A26B-2527FC55E370}.Debug|Any CPU.ActiveCfg = Debug|iPhone
+		{922CF106-ECF0-4296-A26B-2527FC55E370}.Debug|Any CPU.Build.0 = Debug|iPhone
+		{922CF106-ECF0-4296-A26B-2527FC55E370}.Debug|Any CPU.Deploy.0 = Debug|iPhone
+		{922CF106-ECF0-4296-A26B-2527FC55E370}.Debug|iPhone.ActiveCfg = Debug|iPhone
+		{922CF106-ECF0-4296-A26B-2527FC55E370}.Debug|iPhone.Build.0 = Debug|iPhone
+		{922CF106-ECF0-4296-A26B-2527FC55E370}.Debug|iPhone.Deploy.0 = Debug|iPhone
+		{922CF106-ECF0-4296-A26B-2527FC55E370}.Debug|iPhoneSimulator.ActiveCfg = Debug|iPhoneSimulator
+		{922CF106-ECF0-4296-A26B-2527FC55E370}.Debug|iPhoneSimulator.Build.0 = Debug|iPhoneSimulator
+		{922CF106-ECF0-4296-A26B-2527FC55E370}.Debug|iPhoneSimulator.Deploy.0 = Debug|iPhoneSimulator
+		{922CF106-ECF0-4296-A26B-2527FC55E370}.Release|Any CPU.ActiveCfg = Release|iPhoneSimulator
+		{922CF106-ECF0-4296-A26B-2527FC55E370}.Release|Any CPU.Build.0 = Release|iPhoneSimulator
+		{922CF106-ECF0-4296-A26B-2527FC55E370}.Release|Any CPU.Deploy.0 = Release|iPhoneSimulator
+		{922CF106-ECF0-4296-A26B-2527FC55E370}.Release|iPhone.ActiveCfg = Release|iPhone
+		{922CF106-ECF0-4296-A26B-2527FC55E370}.Release|iPhone.Build.0 = Release|iPhone
+		{922CF106-ECF0-4296-A26B-2527FC55E370}.Release|iPhone.Deploy.0 = Release|iPhone
+		{922CF106-ECF0-4296-A26B-2527FC55E370}.Release|iPhoneSimulator.ActiveCfg = Release|iPhoneSimulator
+		{922CF106-ECF0-4296-A26B-2527FC55E370}.Release|iPhoneSimulator.Build.0 = Release|iPhoneSimulator
+		{922CF106-ECF0-4296-A26B-2527FC55E370}.Release|iPhoneSimulator.Deploy.0 = Release|iPhoneSimulator
+		{468636B4-321C-44BF-BE1B-0A092FFC16FB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{468636B4-321C-44BF-BE1B-0A092FFC16FB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{468636B4-321C-44BF-BE1B-0A092FFC16FB}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{468636B4-321C-44BF-BE1B-0A092FFC16FB}.Debug|iPhone.ActiveCfg = Debug|Any CPU
+		{468636B4-321C-44BF-BE1B-0A092FFC16FB}.Debug|iPhone.Build.0 = Debug|Any CPU
+		{468636B4-321C-44BF-BE1B-0A092FFC16FB}.Debug|iPhone.Deploy.0 = Debug|Any CPU
+		{468636B4-321C-44BF-BE1B-0A092FFC16FB}.Debug|iPhoneSimulator.ActiveCfg = Debug|Any CPU
+		{468636B4-321C-44BF-BE1B-0A092FFC16FB}.Debug|iPhoneSimulator.Build.0 = Debug|Any CPU
+		{468636B4-321C-44BF-BE1B-0A092FFC16FB}.Debug|iPhoneSimulator.Deploy.0 = Debug|Any CPU
+		{468636B4-321C-44BF-BE1B-0A092FFC16FB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{468636B4-321C-44BF-BE1B-0A092FFC16FB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{468636B4-321C-44BF-BE1B-0A092FFC16FB}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{468636B4-321C-44BF-BE1B-0A092FFC16FB}.Release|iPhone.ActiveCfg = Release|Any CPU
+		{468636B4-321C-44BF-BE1B-0A092FFC16FB}.Release|iPhone.Build.0 = Release|Any CPU
+		{468636B4-321C-44BF-BE1B-0A092FFC16FB}.Release|iPhone.Deploy.0 = Release|Any CPU
+		{468636B4-321C-44BF-BE1B-0A092FFC16FB}.Release|iPhoneSimulator.ActiveCfg = Release|Any CPU
+		{468636B4-321C-44BF-BE1B-0A092FFC16FB}.Release|iPhoneSimulator.Build.0 = Release|Any CPU
+		{468636B4-321C-44BF-BE1B-0A092FFC16FB}.Release|iPhoneSimulator.Deploy.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E0CAD328-CB6A-44B9-9A01-149A1D996556}
+	EndGlobalSection
+EndGlobal

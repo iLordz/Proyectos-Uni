@@ -1,0 +1,19 @@
+C:\Users\Corei3_21\source\repos\ClassPaselista\ConsolePrueebaRapida\bin\Debug\ConsolePrueebaRapida.exe.config
+C:\Users\Corei3_21\source\repos\ClassPaselista\ConsolePrueebaRapida\bin\Debug\ConsolePrueebaRapida.exe
+C:\Users\Corei3_21\source\repos\ClassPaselista\ConsolePrueebaRapida\bin\Debug\ConsolePrueebaRapida.pdb
+C:\Users\Corei3_21\source\repos\ClassPaselista\ConsolePrueebaRapida\obj\Debug\ConsolePrueebaRapida.csproj.AssemblyReference.cache
+C:\Users\Corei3_21\source\repos\ClassPaselista\ConsolePrueebaRapida\obj\Debug\ConsolePrueebaRapida.csproj.CoreCompileInputs.cache
+C:\Users\Corei3_21\source\repos\ClassPaselista\ConsolePrueebaRapida\obj\Debug\ConsolePrueebaRapida.exe
+C:\Users\Corei3_21\source\repos\ClassPaselista\ConsolePrueebaRapida\obj\Debug\ConsolePrueebaRapida.pdb
+C:\Users\Corei3_21\source\repos\ClassPaselista\ConsolePrueebaRapida\bin\Debug\ClassPaselista.dll
+C:\Users\Corei3_21\source\repos\ClassPaselista\ConsolePrueebaRapida\bin\Debug\ClassPaselista.pdb
+C:\Users\Corei3_21\source\repos\ClassPaselista\ConsolePrueebaRapida\obj\Debug\ConsolePrueebaRapida.csproj.CopyComplete
+D:\9°B Desarrollo Web Integral\ClassPaselista\ConsolePrueebaRapida\bin\Debug\ClassPaselista.dll
+D:\9°B Desarrollo Web Integral\ClassPaselista\ConsolePrueebaRapida\obj\Debug\ConsolePrueebaRapida.csproj.AssemblyReference.cache
+D:\9°B Desarrollo Web Integral\ClassPaselista\ConsolePrueebaRapida\obj\Debug\ConsolePrueebaRapida.csproj.CoreCompileInputs.cache
+D:\9°B Desarrollo Web Integral\ClassPaselista\ConsolePrueebaRapida\obj\Debug\ConsolePrueebaRapida.exe
+D:\9°B Desarrollo Web Integral\ClassPaselista\ConsolePrueebaRapida\obj\Debug\ConsolePrueebaRapida.pdb
+D:\9°B Desarrollo Web Integral\ClassPaselista\ConsolePrueebaRapida\bin\Debug\ConsolePrueebaRapida.exe.config
+D:\9°B Desarrollo Web Integral\ClassPaselista\ConsolePrueebaRapida\bin\Debug\ConsolePrueebaRapida.exe
+D:\9°B Desarrollo Web Integral\ClassPaselista\ConsolePrueebaRapida\bin\Debug\ConsolePrueebaRapida.pdb
+D:\9°B Desarrollo Web Integral\ClassPaselista\ConsolePrueebaRapida\obj\Debug\ConsoleP.18E00FC3.Up2Date

@@ -1,0 +1,32 @@
+C:\Users\totis\OneDrive\Escritorio\}\arqui\ListaLigada\ListaLigada\bin\Debug\net6.0-windows\ListaLigada.exe
+C:\Users\totis\OneDrive\Escritorio\}\arqui\ListaLigada\ListaLigada\bin\Debug\net6.0-windows\ListaLigada.deps.json
+C:\Users\totis\OneDrive\Escritorio\}\arqui\ListaLigada\ListaLigada\bin\Debug\net6.0-windows\ListaLigada.runtimeconfig.json
+C:\Users\totis\OneDrive\Escritorio\}\arqui\ListaLigada\ListaLigada\bin\Debug\net6.0-windows\ListaLigada.dll
+C:\Users\totis\OneDrive\Escritorio\}\arqui\ListaLigada\ListaLigada\bin\Debug\net6.0-windows\ListaLigada.pdb
+C:\Users\totis\OneDrive\Escritorio\}\arqui\ListaLigada\ListaLigada\obj\Debug\net6.0-windows\ListaLigada.Form1.resources
+C:\Users\totis\OneDrive\Escritorio\}\arqui\ListaLigada\ListaLigada\obj\Debug\net6.0-windows\ListaLigada.csproj.GenerateResource.cache
+C:\Users\totis\OneDrive\Escritorio\}\arqui\ListaLigada\ListaLigada\obj\Debug\net6.0-windows\ListaLigada.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\totis\OneDrive\Escritorio\}\arqui\ListaLigada\ListaLigada\obj\Debug\net6.0-windows\ListaLigada.AssemblyInfoInputs.cache
+C:\Users\totis\OneDrive\Escritorio\}\arqui\ListaLigada\ListaLigada\obj\Debug\net6.0-windows\ListaLigada.AssemblyInfo.cs
+C:\Users\totis\OneDrive\Escritorio\}\arqui\ListaLigada\ListaLigada\obj\Debug\net6.0-windows\ListaLigada.csproj.CoreCompileInputs.cache
+C:\Users\totis\OneDrive\Escritorio\}\arqui\ListaLigada\ListaLigada\obj\Debug\net6.0-windows\ListaLigada.dll
+C:\Users\totis\OneDrive\Escritorio\}\arqui\ListaLigada\ListaLigada\obj\Debug\net6.0-windows\refint\ListaLigada.dll
+C:\Users\totis\OneDrive\Escritorio\}\arqui\ListaLigada\ListaLigada\obj\Debug\net6.0-windows\ListaLigada.pdb
+C:\Users\totis\OneDrive\Escritorio\}\arqui\ListaLigada\ListaLigada\obj\Debug\net6.0-windows\ListaLigada.genruntimeconfig.cache
+C:\Users\totis\OneDrive\Escritorio\}\arqui\ListaLigada\ListaLigada\obj\Debug\net6.0-windows\ref\ListaLigada.dll
+E:\7°A Arquitectura de Software\ListaLigada\ListaLigada\bin\Debug\net6.0-windows\ListaLigada.exe
+E:\7°A Arquitectura de Software\ListaLigada\ListaLigada\bin\Debug\net6.0-windows\ListaLigada.deps.json
+E:\7°A Arquitectura de Software\ListaLigada\ListaLigada\bin\Debug\net6.0-windows\ListaLigada.runtimeconfig.json
+E:\7°A Arquitectura de Software\ListaLigada\ListaLigada\bin\Debug\net6.0-windows\ListaLigada.dll
+E:\7°A Arquitectura de Software\ListaLigada\ListaLigada\bin\Debug\net6.0-windows\ListaLigada.pdb
+E:\7°A Arquitectura de Software\ListaLigada\ListaLigada\obj\Debug\net6.0-windows\ListaLigada.Form1.resources
+E:\7°A Arquitectura de Software\ListaLigada\ListaLigada\obj\Debug\net6.0-windows\ListaLigada.csproj.GenerateResource.cache
+E:\7°A Arquitectura de Software\ListaLigada\ListaLigada\obj\Debug\net6.0-windows\ListaLigada.GeneratedMSBuildEditorConfig.editorconfig
+E:\7°A Arquitectura de Software\ListaLigada\ListaLigada\obj\Debug\net6.0-windows\ListaLigada.AssemblyInfoInputs.cache
+E:\7°A Arquitectura de Software\ListaLigada\ListaLigada\obj\Debug\net6.0-windows\ListaLigada.AssemblyInfo.cs
+E:\7°A Arquitectura de Software\ListaLigada\ListaLigada\obj\Debug\net6.0-windows\ListaLigada.csproj.CoreCompileInputs.cache
+E:\7°A Arquitectura de Software\ListaLigada\ListaLigada\obj\Debug\net6.0-windows\ListaLigada.dll
+E:\7°A Arquitectura de Software\ListaLigada\ListaLigada\obj\Debug\net6.0-windows\refint\ListaLigada.dll
+E:\7°A Arquitectura de Software\ListaLigada\ListaLigada\obj\Debug\net6.0-windows\ListaLigada.pdb
+E:\7°A Arquitectura de Software\ListaLigada\ListaLigada\obj\Debug\net6.0-windows\ListaLigada.genruntimeconfig.cache
+E:\7°A Arquitectura de Software\ListaLigada\ListaLigada\obj\Debug\net6.0-windows\ref\ListaLigada.dll

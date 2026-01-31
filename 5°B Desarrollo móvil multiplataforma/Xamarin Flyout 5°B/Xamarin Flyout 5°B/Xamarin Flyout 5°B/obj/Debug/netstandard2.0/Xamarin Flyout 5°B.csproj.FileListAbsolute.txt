@@ -1,0 +1,15 @@
+C:\5°B\Xamarin Flyout 5°B\Xamarin Flyout 5°B\Xamarin Flyout 5°B\bin\Debug\netstandard2.0\Xamarin Flyout 5°B.deps.json
+C:\5°B\Xamarin Flyout 5°B\Xamarin Flyout 5°B\Xamarin Flyout 5°B\bin\Debug\netstandard2.0\Xamarin Flyout 5°B.dll
+C:\5°B\Xamarin Flyout 5°B\Xamarin Flyout 5°B\Xamarin Flyout 5°B\bin\Debug\netstandard2.0\ref\Xamarin Flyout 5°B.dll
+C:\5°B\Xamarin Flyout 5°B\Xamarin Flyout 5°B\Xamarin Flyout 5°B\bin\Debug\netstandard2.0\Xamarin Flyout 5°B.pdb
+C:\5°B\Xamarin Flyout 5°B\Xamarin Flyout 5°B\Xamarin Flyout 5°B\obj\Debug\netstandard2.0\Xamarin Flyout 5°B.csproj.AssemblyReference.cache
+C:\5°B\Xamarin Flyout 5°B\Xamarin Flyout 5°B\Xamarin Flyout 5°B\obj\Debug\netstandard2.0\Xamarin Flyout 5°B.GeneratedMSBuildEditorConfig.editorconfig
+C:\5°B\Xamarin Flyout 5°B\Xamarin Flyout 5°B\Xamarin Flyout 5°B\obj\Debug\netstandard2.0\App.xaml.g.cs
+C:\5°B\Xamarin Flyout 5°B\Xamarin Flyout 5°B\Xamarin Flyout 5°B\obj\Debug\netstandard2.0\MainPage.xaml.g.cs
+C:\5°B\Xamarin Flyout 5°B\Xamarin Flyout 5°B\Xamarin Flyout 5°B\obj\Debug\netstandard2.0\Xamarin Flyout 5°B.AssemblyInfoInputs.cache
+C:\5°B\Xamarin Flyout 5°B\Xamarin Flyout 5°B\Xamarin Flyout 5°B\obj\Debug\netstandard2.0\Xamarin Flyout 5°B.AssemblyInfo.cs
+C:\5°B\Xamarin Flyout 5°B\Xamarin Flyout 5°B\Xamarin Flyout 5°B\obj\Debug\netstandard2.0\Xamarin Flyout 5°B.csproj.CoreCompileInputs.cache
+C:\5°B\Xamarin Flyout 5°B\Xamarin Flyout 5°B\Xamarin Flyout 5°B\obj\Debug\netstandard2.0\XamlC.stamp
+C:\5°B\Xamarin Flyout 5°B\Xamarin Flyout 5°B\Xamarin Flyout 5°B\obj\Debug\netstandard2.0\Xamarin Flyout 5°B.dll
+C:\5°B\Xamarin Flyout 5°B\Xamarin Flyout 5°B\Xamarin Flyout 5°B\obj\Debug\netstandard2.0\ref\Xamarin Flyout 5°B.dll
+C:\5°B\Xamarin Flyout 5°B\Xamarin Flyout 5°B\Xamarin Flyout 5°B\obj\Debug\netstandard2.0\Xamarin Flyout 5°B.pdb

@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.29123.88
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebMVCSuma", "WebMVCZoom\WebMVCSuma.csproj", "{0EA5E58B-907C-477D-9A8E-B737625CF64D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0EA5E58B-907C-477D-9A8E-B737625CF64D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0EA5E58B-907C-477D-9A8E-B737625CF64D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0EA5E58B-907C-477D-9A8E-B737625CF64D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0EA5E58B-907C-477D-9A8E-B737625CF64D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C64750E0-85CE-46A6-831D-DCA09DE18D90}
+	EndGlobalSection
+EndGlobal

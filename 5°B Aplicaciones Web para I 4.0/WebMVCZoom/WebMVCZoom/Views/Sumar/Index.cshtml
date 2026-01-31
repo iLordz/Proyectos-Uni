@@ -1,0 +1,35 @@
+﻿
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Index</title>
+</head>
+<body>
+    <h2>Suma de 2 numeros</h2>
+    <form action="Index" method="post">
+        <div>
+            Numero 1:
+            <input type="text" name="txtnume1" id="txtnume1" />
+            <br />
+            Numero 2:
+            <input type="text" name="txtnume2" />
+            <br />
+            Resultado:
+            <input type="text" name="txtresulta" value="@ViewBag.resultado"/>
+            <br />
+
+            <button type="submit">Sumar</button>
+            <br />
+            <br />
+            <input type="text" value="@ViewBag.cadenita" />
+
+        </div>
+    </form>
+</body>
+</html>

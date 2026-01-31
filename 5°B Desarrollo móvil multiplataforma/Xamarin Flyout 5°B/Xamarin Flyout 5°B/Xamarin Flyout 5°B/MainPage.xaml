@@ -1,0 +1,95 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Xamarin_Flyout_5_B.MainPage">
+
+    <ScrollView>
+        <StackLayout>
+            <Frame,BackgroundColor="#2196F3" Padding="5" Margin="15" CornerRadius="50"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center">
+                <Image BackgroundColor="Beige"
+                       Source="38-383817_spiderman-png.webp"
+                       Aspect="AspectFill"
+                       HeightRequest="100"
+                       WidthRequest="100"
+                 </Image>
+            </Frame>
+            <Frame,BackgroundColor="#2196F3" Padding="5" Margin="15" CornerRadius="50"
+                    HorizontalOptions="Start"
+                <Image BackgroundColor="Beige"
+                       Source="spiderman.webp"
+                       Aspect="Fill"
+                       Margin="-10"
+                       HeightRequest="100"
+                       WidthRequest="100"
+                </Image>
+            </Frame>
+            <StackLayout Orientation="Horizontal" HorizontalOptions="Center">
+                <Image BackgroundColor="Indigo"
+                        Source="spiderman.webp"
+                        HeightRequest="100"
+                        WidthRequest="100"
+                        HorizontalOptions="Start"
+                        Margin="0,15,0,20">
+                </Image>
+                <Image BackgroundColor="Indigo"
+                       Source="spiderman.webp"
+                       WidthRequest="100"
+                       HeightRequest="100"
+                       HorizontalOptions="Start"
+                       Margin="0,15,0,20"
+                </Image>
+                <Image BackgroundColor="Indigo"
+                       Source="spiderman.webp"
+                       WidthRequest="100"
+                       HeightRequest="100"
+                       HorizontalOptions="Start"
+                       Margin="0,15,0,20"
+                </Image>
+            </StackLayout>
+            <Label Text="Hola mundo"
+                    TextColor="Cyan"
+                    HorizontalOptions="Center"
+                    FontSize="Large"
+                    FontAttributes="Bold" />
+            <Label Text="Hola mundo"
+                    TextColor="Cyan"
+                    HorizontalTextAlignment="Center"
+                    FontSize="Medium"
+                    FontAttributes="Bold"
+                    BackgroundColor="Tomato"/>
+            <Label Text="Hola mundo"
+                    TextColor="Orange"
+                    HorizontalOptions="CenterAndExpand"
+                    FontSize="Title"
+                    FontAttributes="Bold"
+                    BackgroundColor="Azure"/>
+            <Label Text="Bienvenido a mi app"
+                    TextColor="White"
+                    HorizontalOptions="Center"
+                    FontSize="20"
+                    FontAttributes="Bold"
+                    BackgroundColor="Tomato"
+                    Margin="10"
+                    Padding="10"
+                    TextDecorations="Underline"
+                    CharacterSpacing="1"
+                    WidthRequest="250"
+                    TextTransform="Uppercase"/>
+            </Label>
+            <Entry Placeholder="Capture Direccion"
+                    WidthRequest="160"
+                    HorizontalOptions="Center"
+                    BackgroundColor="CornflowerBlue"
+                    Margin="0,15,0,20"
+            </Entry>
+            <Button Text="Mensaje"
+                    HeightRequest="60"
+                    WidthRequest="50"
+                    BackgroundColor="YellowGreen"
+                    Clicked="Button_Clicked">
+            
+        </StackLayout>
+    </ScrollView>
+</ContentPage>

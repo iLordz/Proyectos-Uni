@@ -1,0 +1,31 @@
+C:\Webint9B\WinContextoGrafico\WinContextoGrafico\bin\Debug\WinContextoGrafico.exe.config
+C:\Webint9B\WinContextoGrafico\WinContextoGrafico\bin\Debug\WinContextoGrafico.exe
+C:\Webint9B\WinContextoGrafico\WinContextoGrafico\bin\Debug\WinContextoGrafico.pdb
+C:\Webint9B\WinContextoGrafico\WinContextoGrafico\bin\Debug\ClassGDI1.dll
+C:\Webint9B\WinContextoGrafico\WinContextoGrafico\bin\Debug\ClassGDI1.pdb
+C:\Webint9B\WinContextoGrafico\WinContextoGrafico\obj\Debug\WinContextoGrafico.csproj.AssemblyReference.cache
+C:\Webint9B\WinContextoGrafico\WinContextoGrafico\obj\Debug\WinContextoGrafico.csproj.SuggestedBindingRedirects.cache
+C:\Webint9B\WinContextoGrafico\WinContextoGrafico\obj\Debug\WinContextoGrafico.Form1.resources
+C:\Webint9B\WinContextoGrafico\WinContextoGrafico\obj\Debug\WinContextoGrafico.Properties.Resources.resources
+C:\Webint9B\WinContextoGrafico\WinContextoGrafico\obj\Debug\WinContextoGrafico.csproj.GenerateResource.cache
+C:\Webint9B\WinContextoGrafico\WinContextoGrafico\obj\Debug\WinContextoGrafico.csproj.CoreCompileInputs.cache
+C:\Webint9B\WinContextoGrafico\WinContextoGrafico\obj\Debug\WinContextoGrafico.csproj.CopyComplete
+C:\Webint9B\WinContextoGrafico\WinContextoGrafico\obj\Debug\WinContextoGrafico.exe
+C:\Webint9B\WinContextoGrafico\WinContextoGrafico\obj\Debug\WinContextoGrafico.pdb
+C:\Webint9B\WinContextoGrafico\WinContextoGrafico\obj\Debug\WinContextoGrafico.Form2.resources
+C:\Webint9B\WinContextoGrafico\WinContextoGrafico\obj\Debug\WinContextoGrafico.Form3.resources
+D:\9°B Desarrollo Web Integral\WinContextoGrafico\WinContextoGrafico\bin\Debug\WinContextoGrafico.exe.config
+D:\9°B Desarrollo Web Integral\WinContextoGrafico\WinContextoGrafico\bin\Debug\WinContextoGrafico.exe
+D:\9°B Desarrollo Web Integral\WinContextoGrafico\WinContextoGrafico\bin\Debug\WinContextoGrafico.pdb
+D:\9°B Desarrollo Web Integral\WinContextoGrafico\WinContextoGrafico\bin\Debug\ClassGDI1.dll
+D:\9°B Desarrollo Web Integral\WinContextoGrafico\WinContextoGrafico\bin\Debug\ClassGDI1.pdb
+D:\9°B Desarrollo Web Integral\WinContextoGrafico\WinContextoGrafico\obj\Debug\WinContextoGrafico.csproj.AssemblyReference.cache
+D:\9°B Desarrollo Web Integral\WinContextoGrafico\WinContextoGrafico\obj\Debug\WinContextoGrafico.Form1.resources
+D:\9°B Desarrollo Web Integral\WinContextoGrafico\WinContextoGrafico\obj\Debug\WinContextoGrafico.Form2.resources
+D:\9°B Desarrollo Web Integral\WinContextoGrafico\WinContextoGrafico\obj\Debug\WinContextoGrafico.Form3.resources
+D:\9°B Desarrollo Web Integral\WinContextoGrafico\WinContextoGrafico\obj\Debug\WinContextoGrafico.Properties.Resources.resources
+D:\9°B Desarrollo Web Integral\WinContextoGrafico\WinContextoGrafico\obj\Debug\WinContextoGrafico.csproj.GenerateResource.cache
+D:\9°B Desarrollo Web Integral\WinContextoGrafico\WinContextoGrafico\obj\Debug\WinContextoGrafico.csproj.CoreCompileInputs.cache
+D:\9°B Desarrollo Web Integral\WinContextoGrafico\WinContextoGrafico\obj\Debug\WinConte.A5B24EA5.Up2Date
+D:\9°B Desarrollo Web Integral\WinContextoGrafico\WinContextoGrafico\obj\Debug\WinContextoGrafico.exe
+D:\9°B Desarrollo Web Integral\WinContextoGrafico\WinContextoGrafico\obj\Debug\WinContextoGrafico.pdb

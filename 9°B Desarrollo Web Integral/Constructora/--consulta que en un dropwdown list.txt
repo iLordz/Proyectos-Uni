@@ -1,0 +1,73 @@
+--consulta que en un dropwdown list aparezaca las obras y seleccionando una obra cuando click en un botonen un grid view debera aparecer todos los materiales unidad de medida y proveedores 
+
+--Voy a dar dos fechas fechas inicial y fecha final me debera aparece en un grid view las obras materiales, los materiales, unidad de medida y los proveedores que han surtido material en esas fechas
+
+System.MissingMethodException: 'Método no encontrado: 'Void ClassEntidades.obra.set_idobra(System.String)'.'
+
+        public List<obra> Obtenerobrasselecc(ref string msj, string selectedValue)
+        {
+            List<obra> listasalida = null;
+            MySqlConnection cnt1 = null;
+
+            try
+            {
+                cnt1 = objdal.AbrirConexion(ref msj);
+                MySqlDataReader repo2 = null;
+
+                // Consulta SQL con un filtro basado en el valor seleccionado
+                string query = @"SELECT DISTINCT
+                            o.id,
+                            o.Recibio,
+                            o.Entrega,
+                            o.Cantidad,
+                            o.Fecha_entrega,
+                            m.NombreMat as material,
+                            p.AgenteVentas as proveedormaterial,
+                            ob.NombreObra as obra
+                         FROM obramaterialproveedor o
+                         INNER JOIN material m ON o.material = m.Idmaterial
+                         INNER JOIN proveedormaterial p ON o.proveedor = p.idproveedor
+                         INNER JOIN obra ob ON o.Obra = ob.idObra
+                         WHERE ob.idObra = @selectedValue"; // Filtrado por obra
+
+                // Preparar el comando con el parámetro
+                MySqlCommand cmd = new MySqlCommand(query, cnt1);
+                cmd.Parameters.AddWithValue("@selectedValue", selectedValue);
+
+                repo2 = cmd.ExecuteReader();
+
+                if (repo2 != null)
+                {
+                    listasalida = new List<obra>();
+                    while (repo2.Read())
+                    {
+                        listasalida.Add(new obra()
+                        {
+                            id = repo2["id"].ToString(),
+                            Nombre = repo2["Recibio"].ToString(),
+                            direccion = repo2["Entrega"].ToString(),
+                            fechaini = repo2["Cantidad"].ToString(),
+                            fechafin = repo2["Fecha_entrega"].ToString(),
+                            dueño = repo2["material"].ToString(),
+                            responsable = repo2["proveedormaterial"].ToString(),
+                            tel = repo2["obra"].ToString(),
+                            // Si necesitas más campos, asegúrate de agregarlos aquí correctamente
+                        });
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                msj = "Error: " + ex.Message;
+            }
+            finally
+            {
+                if (cnt1 != null)
+                {
+                    cnt1.Close();
+                    cnt1.Dispose();
+                }
+            }
+
+            return listasalida;
+        }

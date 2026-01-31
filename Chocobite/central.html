@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>ChocoBite</title>
+    <link rel="stylesheet" href="dise/act5.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://getbootstrap.com/docs/5.3/assets/css/docs.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+
+<body>
+    <div class="contenedor">
+        <div class="header">
+            <img src="img\logo.png" class="logo1" height="150" width="300">
+            <ul class="menu top">
+                <li class="accion"><a href="#">Categoria</a>
+                    <div class="mostrar">
+                        <a href="">Chico</a>
+                        <a href="">Mediano</a>
+                        <a href="">Grande</a>
+                    </div>
+                </li>
+                <li class="accion"><a href="#">Precios</a>
+                    <div class="mostrar">
+                        <a href="">$100</a>
+                        <a href="">$200</a>
+                        <a href="">$300</a>
+                        <a href="">Mayores</a>
+                    </div>
+                </li>
+                <li class="accion"><a href="#">Dejanos tu comentario</a>
+                    <div class="mostrar">
+                        <textarea name="" id="" cols="23" rows="7"></textarea>
+                        <a href=""><button class="boton">Enviar</button></a>
+                    </div>
+                </li>
+            </ul>
+            <div class="redes">
+                <a href="https://www.facebook.com/Choco-Bite-104031849008319/" target="_blank">
+                    <img src="img\Facebook.png" class="redes1" height="60" width="80">
+                </a>
+                <a href="https://instagram.com/choco_bite19?igshid=YmMyMTA2M2Y=" target="_blank">
+                    <img src="img\Instagram.png" class="redes1" height="80" width="80">
+                </a>
+                <a href="#" target="_blank">
+                    <img src="img\discord.png" class="redes1" height="80" width="80">
+                </a>
+            </div>
+        </div>
+        <h1 class="center-align titulo">Recomendaciones</h1>
+        <div id="carouselExampleIndicators" class="carousel slide">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class=""
+                    aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+                    aria-label="Slide 2" class="active" aria-current="true"></button>
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+                    aria-label="Slide 3"></button>
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="3"
+                    aria-label="Slide 4"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item">
+                    <img src="img/corazones.jpg" svg class="bd-placeholder-img bd-placeholder-img-lg d-block w-100"
+                        width="2000" height="800" xmlns="http://www.w3.org/2000/svg" role="img"
+                        aria-label="Placeholder: First slide" preserveAspectRatio="xMidYMid slice" focusable="false">
+                    <title>Placeholder</title>
+                    <rect width="100%" height="100%" fill="#777"></rect><text x="50%" y="50%" fill="#555"
+                        dy=".3em"></text></svg>
+                </div>
+                <div class="carousel-item active">
+                    <img src="img/huevos.jpg" svg class="bd-placeholder-img bd-placeholder-img-lg d-block w-100"
+                        width="800" height="800" xmlns="http://www.w3.org/2000/svg" role="img"
+                        aria-label="Placeholder: Second slide" preserveAspectRatio="xMidYMid slice" focusable="false">
+                    <title>Placeholder</title>
+                    <rect width="100%" height="100%" fill="#666"></rect><text x="50%" y="50%" fill="#444"
+                        dy=".3em"></text></svg>
+                </div>
+                <div class="carousel-item">
+                    <img src="img/choco.jpg" svg class="bd-placeholder-img bd-placeholder-img-lg d-block w-100"
+                        width="800" height="800" xmlns="http://www.w3.org/2000/svg" role="img"
+                        aria-label="Placeholder: Third slide" preserveAspectRatio="xMidYMid slice" focusable="false">
+                    <title>Placeholder</title>
+                    <rect width="100%" height="100%" fill="#555"></rect><text x="50%" y="50%" fill="#333"
+                        dy=".3em"></text></svg>
+                </div>
+                <div class="carousel-item">
+                    <img src="img/cora.jpg" svg class="bd-placeholder-img bd-placeholder-img-lg d-block w-100"
+                        width="800" height="800" xmlns="http://www.w3.org/2000/svg" role="img"
+                        aria-label="Placeholder: Third slide" preserveAspectRatio="xMidYMid slice" focusable="false">
+                    <title>Placeholder</title>
+                    <rect width="100%" height="100%" fill="#555"></rect><text x="50%" y="50%" fill="#333"
+                        dy=".3em"></text></svg>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+
+        <div class="pb">
+            <a href="final.html"><button class="boton">Publicar</button></a>
+            <a href="Pagina principal.html"><button class="boton">Cancelar</button></a>
+            <button onclick="agregarAlCarrito()">Agregar al carrito de compras</button>
+
+            <script>
+                function agregarAlCarrito() {
+                    alert("¡Producto agregado al carrito de compras!");
+                }
+            </script>
+        </div>
+        <div class="row1">
+            <div class="col1">
+                <li class="foot">
+                    <div class="sabor">
+                        <h2>Sabores</h2>
+                        <div class="footer">
+                            <a href="#">Fresa</a>
+                            <a href="#">Zarzamora</a>
+                            <a href="#">Uva</a>
+                            <a href="">Platano</a>
+                            <a href="">Ciruela</a>
+                            <a href="">Arandano</a>
+                        </div>
+                    </div>
+                </li>
+            </div>
+            <div class="col1">
+                <h2>Figuras</h2>
+                <img src="img/moldes.png" width="265" height="200">
+            </div>
+            <div class="col1">
+                <h2>Grabado</h2>
+                <textarea name="" id="" cols="30" rows="12"></textarea>
+                <a href=""><button class="boton">Enviar</button></a>
+            </div>
+        </div>
+        <div class="footer">
+            <h2> Creadores</h2>
+            <div class="creadores">
+                <li>
+                    <p>Oscar Armando Escobar Rojas</p>
+                </li>
+                <li>
+                    <p>Lizeth Fernada Lopez Delgado</p>
+                </li>
+                <li>
+                    <p>Gabriela Amaro Flores</p>
+                </li>
+                <li>
+                    <p>David Gaspar Romero</p>
+                </li>
+            </div>
+        </div>
+    </div>
+
+    
+</body>
+
+</html>

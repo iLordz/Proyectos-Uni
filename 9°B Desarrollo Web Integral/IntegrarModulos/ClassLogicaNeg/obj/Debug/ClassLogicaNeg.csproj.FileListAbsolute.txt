@@ -1,0 +1,2 @@
+D:\9°B Desarrollo Web Integral\IntegrarModulos\ClassLogicaNeg\obj\Debug\ClassLogicaNeg.csproj.AssemblyReference.cache
+D:\9°B Desarrollo Web Integral\IntegrarModulos\ClassLogicaNeg\obj\Debug\ClassLogicaNeg.csproj.CoreCompileInputs.cache

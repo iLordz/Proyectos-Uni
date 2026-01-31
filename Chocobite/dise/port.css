@@ -1,0 +1,67 @@
+body{
+    background-color: #82684e;
+}
+
+.contenedor{
+    background-color: #c9b09a;
+    margin: 15px;
+    border-radius: 10px;
+}
+
+.header{
+    border-radius: 10px;
+    height: 100%;
+    width: 300px;
+    background-color: #c9b09a;
+}
+
+/* objetivos*/
+.login{
+    text-align: center;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: none;
+    border-radius: 10px;
+}
+
+/*Boton*/
+
+.boton{
+    text-align: center;
+    font-size: 30px;
+   
+}
+
+.boton a{
+    text-decoration: none;
+    color: black;
+}
+
+/*footer*/
+.footer{
+    text-align: center;
+    *background-color: black;
+    color: #885a3a;
+    font-family: Ink Free;
+    font-size: 30px;
+    text-decoration: none;
+    border-radius: 10px;
+}
+
+.creadores p{
+    display: inline-block;
+    font-size: 30px;
+    color: #885a3a;
+    text-decoration: none;
+}
+
+.creadores {
+    text-decoration: none;
+    overflow: hidden;
+    display: none;
+}
+
+.footer:hover .creadores{
+    display: block;
+    text-decoration: none;
+} 

@@ -1,0 +1,14 @@
+C:\Trabajo\Moviles\Ej_Clase\5C\HpSelector\HpSelector\HpSelector\bin\Debug\netstandard2.0\HpSelector.deps.json
+C:\Trabajo\Moviles\Ej_Clase\5C\HpSelector\HpSelector\HpSelector\bin\Debug\netstandard2.0\HpSelector.dll
+C:\Trabajo\Moviles\Ej_Clase\5C\HpSelector\HpSelector\HpSelector\bin\Debug\netstandard2.0\ref\HpSelector.dll
+C:\Trabajo\Moviles\Ej_Clase\5C\HpSelector\HpSelector\HpSelector\bin\Debug\netstandard2.0\HpSelector.pdb
+C:\Trabajo\Moviles\Ej_Clase\5C\HpSelector\HpSelector\HpSelector\obj\Debug\netstandard2.0\HpSelector.csprojAssemblyReference.cache
+C:\Trabajo\Moviles\Ej_Clase\5C\HpSelector\HpSelector\HpSelector\obj\Debug\netstandard2.0\App.xaml.g.cs
+C:\Trabajo\Moviles\Ej_Clase\5C\HpSelector\HpSelector\HpSelector\obj\Debug\netstandard2.0\MainPage.xaml.g.cs
+C:\Trabajo\Moviles\Ej_Clase\5C\HpSelector\HpSelector\HpSelector\obj\Debug\netstandard2.0\HpSelector.AssemblyInfoInputs.cache
+C:\Trabajo\Moviles\Ej_Clase\5C\HpSelector\HpSelector\HpSelector\obj\Debug\netstandard2.0\HpSelector.AssemblyInfo.cs
+C:\Trabajo\Moviles\Ej_Clase\5C\HpSelector\HpSelector\HpSelector\obj\Debug\netstandard2.0\HpSelector.csproj.CoreCompileInputs.cache
+C:\Trabajo\Moviles\Ej_Clase\5C\HpSelector\HpSelector\HpSelector\obj\Debug\netstandard2.0\XamlC.stamp
+C:\Trabajo\Moviles\Ej_Clase\5C\HpSelector\HpSelector\HpSelector\obj\Debug\netstandard2.0\HpSelector.dll
+C:\Trabajo\Moviles\Ej_Clase\5C\HpSelector\HpSelector\HpSelector\obj\Debug\netstandard2.0\ref\HpSelector.dll
+C:\Trabajo\Moviles\Ej_Clase\5C\HpSelector\HpSelector\HpSelector\obj\Debug\netstandard2.0\HpSelector.pdb

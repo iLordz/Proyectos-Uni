@@ -1,0 +1,12 @@
+C:\Users\Corei3_21\source\repos\ClassPaselista\ClassPaselista\bin\Debug\ClassPaselista.dll
+C:\Users\Corei3_21\source\repos\ClassPaselista\ClassPaselista\bin\Debug\ClassPaselista.pdb
+C:\Users\Corei3_21\source\repos\ClassPaselista\ClassPaselista\obj\Debug\ClassPaselista.csproj.AssemblyReference.cache
+C:\Users\Corei3_21\source\repos\ClassPaselista\ClassPaselista\obj\Debug\ClassPaselista.csproj.CoreCompileInputs.cache
+C:\Users\Corei3_21\source\repos\ClassPaselista\ClassPaselista\obj\Debug\ClassPaselista.dll
+C:\Users\Corei3_21\source\repos\ClassPaselista\ClassPaselista\obj\Debug\ClassPaselista.pdb
+D:\9°B Desarrollo Web Integral\ClassPaselista\ClassPaselista\bin\Debug\ClassPaselista.dll
+D:\9°B Desarrollo Web Integral\ClassPaselista\ClassPaselista\bin\Debug\ClassPaselista.pdb
+D:\9°B Desarrollo Web Integral\ClassPaselista\ClassPaselista\obj\Debug\ClassPaselista.csproj.AssemblyReference.cache
+D:\9°B Desarrollo Web Integral\ClassPaselista\ClassPaselista\obj\Debug\ClassPaselista.csproj.CoreCompileInputs.cache
+D:\9°B Desarrollo Web Integral\ClassPaselista\ClassPaselista\obj\Debug\ClassPaselista.dll
+D:\9°B Desarrollo Web Integral\ClassPaselista\ClassPaselista\obj\Debug\ClassPaselista.pdb

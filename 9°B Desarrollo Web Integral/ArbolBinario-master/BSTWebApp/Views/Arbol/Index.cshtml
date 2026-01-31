@@ -1,0 +1,231 @@
+﻿
+
+@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    ViewBag.Title = "Insertar Números en Árbol Binario";
+}
+@if (ViewBag.DatosNumero != null)
+{
+    <input type="text" value="Matrícula: @(ViewBag.DatosNumero.numero)" readonly />
+}
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewBag.Title</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        /* Estilo adicional para ajustar el tamaño del canvas */
+        #arbolCanvas {
+            max-width: 100%;
+            height: auto;
+            border: 1px solid #000;
+        }
+
+        .form-title {
+            color: #007bff;
+        }
+
+        .btn-light {
+            background-color: #f8f9fa;
+            color: #495057;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container mt-4">
+        <div class="row">
+            <div class="col-md-6">
+
+                <!-- Mostrar mensaje de acción -->
+                <div class="form-group">
+                    <input type="text" id="mensajeAccion" class="form-control" readonly value="@ViewBag.Mensaje" />
+                </div>
+
+                <!-- Mostrar valor mínimo o máximo -->
+                @if (ViewBag.MinMaxValue != null)
+                {
+                    <div class="text-center mb-4">
+                        <h5>@ViewBag.MinMaxTitle:</h5>
+                        <input type="text" class="form-control" value="@ViewBag.MinMaxValue" readonly />
+                    </div>
+                }
+
+                <!-- Formulario para insertar número -->
+                <div class="mb-4">
+                    <h4 class="form-title">Insertar</h4>
+                    <form action="@Url.Action("Insertar", "Arbol")" method="post">
+                        <div class="form-group">
+                            <label for="numeroInsertar">Número:</label>
+                            <input type="number" id="numeroInsertar" name="numero" class="form-control" required />
+                        </div>
+                        <button type="submit" class="btn btn-light">Insertar</button>
+                    </form>
+
+                    <!-- Formulario para buscar número -->
+                    <h4 class="form-title mt-4">Buscar</h4>
+                    <form action="@Url.Action("Buscar", "Arbol")" method="post">
+                        <div class="form-group">
+                            <label for="numeroBuscar">Número:</label>
+                            <input type="number" id="numeroBuscar" name="numero" class="form-control" required />
+                        </div>
+                        <button type="submit" class="btn btn-light">Buscar</button>
+                    </form>
+
+                    <!-- Formulario para eliminar número -->
+                    <h4 class="form-title mt-4">Eliminar</h4>
+                    <form action="@Url.Action("Eliminar", "Arbol")" method="post">
+                        <div class="form-group">
+                            <label for="numeroEliminar">Número:</label>
+                            <input type="number" id="numeroEliminar" name="numero" class="form-control" required />
+                        </div>
+                        <button type="submit" class="btn btn-light">Eliminar</button>
+                    </form>
+
+                    <!-- Formulario para balancear el árbol -->
+                    <form action="@Url.Action("Balancear", "Arbol")" method="post">
+                        <button type="submit" class="btn btn-light mt-4">Balancear Árbol</button>
+                    </form>
+
+                    <!-- Botones para obtener mínimo y máximo -->
+                    <form action="@Url.Action("ObtenerMinimo", "Arbol")" method="post">
+                        <button type="submit" class="btn btn-light mt-2">Obtener Mínimo</button>
+                    </form>
+                    <form action="@Url.Action("ObtenerMaximo", "Arbol")" method="post">
+                        <button type="submit" class="btn btn-light mt-2">Obtener Máximo</button>
+                    </form>
+                </div>
+
+            </div>
+
+            <div class="col-md-6">
+
+                <!-- Recorridos del árbol -->
+                <div class="mb-4">
+                    <h4 class="form-title">Recorridos</h4>
+                    @if (ViewBag.Records != null)
+                    {
+                        <div class="mt-3">
+                            <div class="form-group">
+                                <label for="inOrden">InOrden:</label>
+                                <input type="text" id="inOrden" name="inOrden" class="form-control" value="@string.Join(", ", ViewBag.Records["InOrden"])" readonly />
+                            </div>
+                            <div class="form-group">
+                                <label for="preOrden">PreOrden:</label>
+                                <input type="text" id="preOrden" name="preOrden" class="form-control" value="@string.Join(", ", ViewBag.Records["PreOrden"])" readonly />
+                            </div>
+                            <div class="form-group">
+                                <label for="postOrden">PostOrden:</label>
+                                <input type="text" id="postOrden" name="postOrden" class="form-control" value="@string.Join(", ", ViewBag.Records["PostOrden"])" readonly />
+                            </div>
+                            <div class="form-group">
+                                <label for="porNiveles">Por Niveles:</label>
+                                <input type="text" id="porNiveles" name="porNiveles" class="form-control" value="@string.Join(", ", ViewBag.Records["Por Niveles"])" readonly />
+                            </div>
+                        </div>
+                    }
+                </div>
+
+                <!-- Canvas para dibujar el árbol binario -->
+                <div class="text-center mt-4">
+                    <canvas id="arbolCanvas" width="1000" height="600"></canvas>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap y Scripts -->
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    <script>
+        // Funciones de dibujo del árbol
+        function DrawnTree() {
+            fetch('/Arbol/ObtenerArbol')
+                .then(response => response.json())
+                .then(data => {
+                    var canvas = document.getElementById('arbolCanvas');
+                    if (!canvas) {
+                        console.error('No se encontró el elemento canvas con id arbolCanvas.');
+                        return;
+                    }
+
+                    var ctx = canvas.getContext('2d');
+                    if (!ctx) {
+                        console.error('El contexto 2D del canvas no está disponible.');
+                        return;
+                    }
+
+                    ctx.clearRect(0, 0, canvas.width, canvas.height); 
+                    if (data) {
+                        dibujarNodo(ctx, data, canvas.width / 2, 80, canvas.width / 4);
+                    }
+                })
+                .catch(error => {
+                    console.error('Error al obtener o procesar datos para dibujar el árbol:', error);
+                });
+        }
+
+        function dibujarNodo(ctx, nodo, x, y, offset) {
+            if (nodo === null) return;
+
+            // Radio del nodo
+            const radio = 30;
+
+            // Dibujar el círculo del nodo
+            ctx.beginPath();
+            ctx.arc(x, y, radio, 0, 2 * Math.PI);
+            ctx.stroke();
+
+            // Escribir el valor del nodo dentro del círculo
+            ctx.font = '20px Arial';
+            ctx.textAlign = 'center';
+            ctx.textBaseline = 'middle';
+            ctx.fillText(nodo.valor.toString(), x, y);
+
+            // Calcular el punto de la circunferencia
+            function calcularPuntoCircunferencia(x1, y1, x2, y2, radio) {
+                const dx = x2 - x1;
+                const dy = y2 - y1;
+                const distancia = Math.sqrt(dx * dx + dy * dy);
+                const factor = radio / distancia;
+                return {
+                    x: x1 + dx * factor,
+                    y: y1 + dy * factor
+                };
+            }
+
+            // Dibujar líneas y conectar con nodos hijos
+            if (nodo.izquierdo) {
+                const puntoCircunferenciaPadre = calcularPuntoCircunferencia(x, y, x - offset, y + 100, radio); 
+                const puntoCircunferenciaHijo = calcularPuntoCircunferencia(x - offset, y + 100, x, y, radio); 
+                ctx.beginPath();
+                ctx.moveTo(puntoCircunferenciaPadre.x, puntoCircunferenciaPadre.y);
+                ctx.lineTo(puntoCircunferenciaHijo.x, puntoCircunferenciaHijo.y);
+                ctx.stroke();
+                dibujarNodo(ctx, nodo.izquierdo, x - offset, y + 100, offset / 2);
+            }
+            if (nodo.derecho) {
+                const puntoCircunferenciaPadre = calcularPuntoCircunferencia(x, y, x + offset, y + 100, radio); 
+                const puntoCircunferenciaHijo = calcularPuntoCircunferencia(x + offset, y + 100, x, y, radio); 
+                ctx.beginPath();
+                ctx.moveTo(puntoCircunferenciaPadre.x, puntoCircunferenciaPadre.y);
+                ctx.lineTo(puntoCircunferenciaHijo.x, puntoCircunferenciaHijo.y);
+                ctx.stroke();
+                dibujarNodo(ctx, nodo.derecho, x + offset, y + 100, offset / 2);
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', function () {
+            DrawnTree();
+        });
+    </script>
+</body>
+</html>
+
+
+
+

@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.4.33110.190
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WinContextoGrafico", "WinContextoGrafico\WinContextoGrafico.csproj", "{D24DD679-3CFE-4D21-ABDF-6B4A7F8BE4C5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClassGDI1", "ClassGDI1\ClassGDI1.csproj", "{0FE2DF47-7C37-457C-A4FD-8954E2E0760B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D24DD679-3CFE-4D21-ABDF-6B4A7F8BE4C5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D24DD679-3CFE-4D21-ABDF-6B4A7F8BE4C5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D24DD679-3CFE-4D21-ABDF-6B4A7F8BE4C5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D24DD679-3CFE-4D21-ABDF-6B4A7F8BE4C5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0FE2DF47-7C37-457C-A4FD-8954E2E0760B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0FE2DF47-7C37-457C-A4FD-8954E2E0760B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0FE2DF47-7C37-457C-A4FD-8954E2E0760B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0FE2DF47-7C37-457C-A4FD-8954E2E0760B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B5196FF8-858F-4183-9E99-729AA3693801}
+	EndGlobalSection
+EndGlobal

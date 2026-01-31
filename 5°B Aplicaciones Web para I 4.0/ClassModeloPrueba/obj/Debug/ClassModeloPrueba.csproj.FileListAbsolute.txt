@@ -1,0 +1,6 @@
+E:\5°B Aplicaciones Web para I 4.0\ClassModeloPrueba\bin\Debug\ClassModeloPrueba.dll
+E:\5°B Aplicaciones Web para I 4.0\ClassModeloPrueba\bin\Debug\ClassModeloPrueba.pdb
+E:\5°B Aplicaciones Web para I 4.0\ClassModeloPrueba\obj\Debug\ClassModeloPrueba.csproj.CoreCompileInputs.cache
+E:\5°B Aplicaciones Web para I 4.0\ClassModeloPrueba\obj\Debug\ClassModeloPrueba.dll
+E:\5°B Aplicaciones Web para I 4.0\ClassModeloPrueba\obj\Debug\ClassModeloPrueba.pdb
+E:\5°B Aplicaciones Web para I 4.0\ClassModeloPrueba\obj\Debug\ClassModeloPrueba.csprojAssemblyReference.cache

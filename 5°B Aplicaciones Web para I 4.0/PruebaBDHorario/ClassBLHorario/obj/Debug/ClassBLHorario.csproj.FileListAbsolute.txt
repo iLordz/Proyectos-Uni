@@ -1,0 +1,9 @@
+C:\Users\Desarrollo2023\Documents\WebADO1\PruebaBDHorario\ClassBLHorario\bin\Debug\ClassBLHorario.dll
+C:\Users\Desarrollo2023\Documents\WebADO1\PruebaBDHorario\ClassBLHorario\bin\Debug\ClassBLHorario.pdb
+C:\Users\Desarrollo2023\Documents\WebADO1\PruebaBDHorario\ClassBLHorario\bin\Debug\ClassADOsql5B.dll
+C:\Users\Desarrollo2023\Documents\WebADO1\PruebaBDHorario\ClassBLHorario\bin\Debug\ClassADOsql5B.pdb
+C:\Users\Desarrollo2023\Documents\WebADO1\PruebaBDHorario\ClassBLHorario\obj\Debug\ClassBLHorario.csprojAssemblyReference.cache
+C:\Users\Desarrollo2023\Documents\WebADO1\PruebaBDHorario\ClassBLHorario\obj\Debug\ClassBLHorario.csproj.CoreCompileInputs.cache
+C:\Users\Desarrollo2023\Documents\WebADO1\PruebaBDHorario\ClassBLHorario\obj\Debug\ClassBLHorario.csproj.CopyComplete
+C:\Users\Desarrollo2023\Documents\WebADO1\PruebaBDHorario\ClassBLHorario\obj\Debug\ClassBLHorario.dll
+C:\Users\Desarrollo2023\Documents\WebADO1\PruebaBDHorario\ClassBLHorario\obj\Debug\ClassBLHorario.pdb

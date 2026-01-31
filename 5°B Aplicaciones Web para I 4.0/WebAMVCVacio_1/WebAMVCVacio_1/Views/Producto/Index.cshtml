@@ -1,0 +1,27 @@
+﻿@model WebAMVCVacio_1.Models.Producto
+
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Index</title>
+    <link href="~/CSS/StyleSheet1.css" rel="stylesheet" />
+</head>
+<body>
+    <div> 
+        <h3>Datos del producto</h3>
+        @Model.id
+        <br />
+        @Model.nombre
+        <br />
+        @Model.marca
+        <br />
+        <b>@Model.Precio</b>
+    </div>
+</body>
+</html>

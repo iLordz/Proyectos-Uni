@@ -1,0 +1,24 @@
+C:\Users\Corei3_21\source\repos\ClassPaselista\Consola2\bin\Debug\Consola2.exe.config
+C:\Users\Corei3_21\source\repos\ClassPaselista\Consola2\bin\Debug\Consola2.exe
+C:\Users\Corei3_21\source\repos\ClassPaselista\Consola2\bin\Debug\Consola2.pdb
+C:\Users\Corei3_21\source\repos\ClassPaselista\Consola2\obj\Debug\Consola2.csproj.AssemblyReference.cache
+C:\Users\Corei3_21\source\repos\ClassPaselista\Consola2\obj\Debug\Consola2.csproj.CoreCompileInputs.cache
+C:\Users\Corei3_21\source\repos\ClassPaselista\Consola2\obj\Debug\Consola2.exe
+C:\Users\Corei3_21\source\repos\ClassPaselista\Consola2\obj\Debug\Consola2.pdb
+C:\Users\Corei3_21\source\repos\ClassPaselista\Consola2\bin\Debug\ClassEquipo_Desarrollo}.dll
+C:\Users\Corei3_21\source\repos\ClassPaselista\Consola2\bin\Debug\ClassPaselista.dll
+C:\Users\Corei3_21\source\repos\ClassPaselista\Consola2\bin\Debug\ClassEquipo_Desarrollo}.pdb
+C:\Users\Corei3_21\source\repos\ClassPaselista\Consola2\bin\Debug\ClassPaselista.pdb
+C:\Users\Corei3_21\source\repos\ClassPaselista\Consola2\obj\Debug\Consola2.csproj.CopyComplete
+D:\9°B Desarrollo Web Integral\ClassPaselista\Consola2\bin\Debug\Consola2.exe.config
+D:\9°B Desarrollo Web Integral\ClassPaselista\Consola2\bin\Debug\Consola2.exe
+D:\9°B Desarrollo Web Integral\ClassPaselista\Consola2\bin\Debug\Consola2.pdb
+D:\9°B Desarrollo Web Integral\ClassPaselista\Consola2\bin\Debug\ClassEquipo_Desarrollo}.dll
+D:\9°B Desarrollo Web Integral\ClassPaselista\Consola2\bin\Debug\ClassPaselista.dll
+D:\9°B Desarrollo Web Integral\ClassPaselista\Consola2\bin\Debug\ClassEquipo_Desarrollo}.pdb
+D:\9°B Desarrollo Web Integral\ClassPaselista\Consola2\bin\Debug\ClassPaselista.pdb
+D:\9°B Desarrollo Web Integral\ClassPaselista\Consola2\obj\Debug\Consola2.csproj.AssemblyReference.cache
+D:\9°B Desarrollo Web Integral\ClassPaselista\Consola2\obj\Debug\Consola2.csproj.CoreCompileInputs.cache
+D:\9°B Desarrollo Web Integral\ClassPaselista\Consola2\obj\Debug\Consola2.csproj.Up2Date
+D:\9°B Desarrollo Web Integral\ClassPaselista\Consola2\obj\Debug\Consola2.exe
+D:\9°B Desarrollo Web Integral\ClassPaselista\Consola2\obj\Debug\Consola2.pdb

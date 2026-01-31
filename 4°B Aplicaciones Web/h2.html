@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>      
+        <script type="text/javascript">
+           var credencial_voto_extrangero = {"registro" :
+                                            [
+
+                                            {"Nombre": "Saul Herrera Solis","Domicilio" : "Guillermo Prieto",
+                                            "Fecha_Nacimiento" : "04/02/2000", "Sexo" : "Masculino", "Curp" : "HPLRA99040200AR", 
+                                            "Lugar_Naciemiento" : "Puebla, Pue", "Año_Registro" : "04/09/2000", "Estado" : "Puebla",
+                                             "Emicion" : "04/02/2000", "Vigencia" : "2028"  },
+
+                                            {"Nombre": "Marco Bacilio","Domicilio" : "Aldma",
+                                            "Fecha_Nacimiento" :"07/10/2002", "Sexo" : "Masculino", "Curp" : "BBCH038548W9E",
+                                             "Lugar_Naciemiento" : "MX", "Año_Registro" : "07/12/2000", "Estado " : "Puebla", 
+                                             "Emicion" : "11/12/2000", "Vigencia" : "2029"  },
+
+                                            {"Nombre": "Marco Bacilio","Domicilio" : "Av Fuentes",
+                                            "Fecha_Nacimiento" : "10/08/2003", "Sexo" : "Masculino",
+                                             "Curp" : "BBCH038548W9E", "Lugar de Naciemiento" : "Puebla, Pue", 
+                                             "Año_Registro" : "07/12/2000", "Estado " : "Puebla", "Emicion" :"11/12/2000", "Vigencia" : "2028"  },
+
+                                            {"Nombre": "Adare Rj","Domicilio" : "Francisco y Madero","Fecha_Nacimiento" : "22/01/2000",
+                                             "Sexo" : "Femenino", "Curp" : "ARJHSSW8765SG", "Lugar de Naciemiento" : "Puebla, Pue",
+                                              "Año_Registro" :"11/12/2000", "Estado " : "Puebla", "Emicion" : "19/12/2000", "Vigencia" : "2030"  },
+
+                                            {"Nombre": "Evelin Castro","Domicilio" : "5 de Febrero",
+                                            "Fecha_Nacimiento" :"28/09/2001", "Sexo" : "Femenino", 
+                                            "Curp" : "ECLAJHDSJYA", "Lugar de Naciemiento" : "Puebla, Pue",
+                                             "Año_Registro" : "21/07/2000", "Estado " : "Puebla", "Emicion" :"14/12/2000", "Vigencia" : "2026"  },
+
+                                            ]
+                            }
+         
+                console.log(credencial_voto_extrangero);
+                //Recorrido y impresion de arreglos sencillos
+                document.writeln("<b>Padron Electoral del Estado de Puebla")
+                for(let i=0; i<credencial_voto_extrangero.registro.length; i++)
+                {
+                    document.writeln("<br>");
+                    document.writeln(`<br><b>Nombre: </b>:${credencial_voto_extrangero.registro[i].Nombre}<br>`+" "+`<b>Domicilio: </b>:${credencial_voto_extrangero.registro[i].Domicilio}<br>`+" "+`<b>Fecha de Nacimiento: </b>:${credencial_voto_extrangero.registro[i].Fecha_Nacimiento}<br>` +" "+ `<b>Curp: </b>:${credencial_voto_extrangero.registro[i].Curp}<br>` +" "+ `<b>Emicion: </b>:${credencial_voto_extrangero.registro[i].Emicion}<br>`+" "+ `<b>Lugar de Nacimiento: </b>:${credencial_voto_extrangero.registro[i].Lugar_Naciemiento}<br>` +" "+ `<b>Sexo: </b>:${credencial_voto_extrangero.registro[i].Sexo}<br>` +" "+ `<b>Vigencia: </b>:${credencial_voto_extrangero.registro[i].Vigencia}`);
+                }
+        </script>
+</body>
+</html>

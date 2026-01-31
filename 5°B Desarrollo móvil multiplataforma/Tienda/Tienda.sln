@@ -1,0 +1,35 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.33414.496
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tienda.Android", "Tienda\Tienda.Android\Tienda.Android.csproj", "{8C7E7A1A-FD0C-4C01-925E-0DDD51825116}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tienda", "Tienda\Tienda\Tienda.csproj", "{209A3BC7-6A22-4AA3-86A8-BA618EECC852}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8C7E7A1A-FD0C-4C01-925E-0DDD51825116}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8C7E7A1A-FD0C-4C01-925E-0DDD51825116}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8C7E7A1A-FD0C-4C01-925E-0DDD51825116}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{8C7E7A1A-FD0C-4C01-925E-0DDD51825116}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8C7E7A1A-FD0C-4C01-925E-0DDD51825116}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8C7E7A1A-FD0C-4C01-925E-0DDD51825116}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{209A3BC7-6A22-4AA3-86A8-BA618EECC852}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{209A3BC7-6A22-4AA3-86A8-BA618EECC852}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{209A3BC7-6A22-4AA3-86A8-BA618EECC852}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{209A3BC7-6A22-4AA3-86A8-BA618EECC852}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{209A3BC7-6A22-4AA3-86A8-BA618EECC852}.Release|Any CPU.Build.0 = Release|Any CPU
+		{209A3BC7-6A22-4AA3-86A8-BA618EECC852}.Release|Any CPU.Deploy.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4FBBD46D-E04A-4669-B468-A07ADA4BFB28}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,10 @@
+node_modules/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
+# Ignorar Unity Library
+**/Library/
+
+# Ignorar RARs grandes
+*.rar

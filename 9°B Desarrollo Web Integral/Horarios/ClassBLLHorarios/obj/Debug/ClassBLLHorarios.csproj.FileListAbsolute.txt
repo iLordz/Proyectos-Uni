@@ -1,0 +1,16 @@
+C:\Users\totis\OneDrive\Escritorio\Horarios\ClassBLLHorarios\bin\Debug\ClassBLLHorarios.dll
+C:\Users\totis\OneDrive\Escritorio\Horarios\ClassBLLHorarios\bin\Debug\ClassBLLHorarios.pdb
+C:\Users\totis\OneDrive\Escritorio\Horarios\ClassBLLHorarios\bin\Debug\MySql.Data.dll
+C:\Users\totis\OneDrive\Escritorio\Horarios\ClassBLLHorarios\obj\Debug\ClassBLLHorarios.csproj.AssemblyReference.cache
+C:\Users\totis\OneDrive\Escritorio\Horarios\ClassBLLHorarios\obj\Debug\ClassBLLHorarios.csproj.CoreCompileInputs.cache
+C:\Users\totis\OneDrive\Escritorio\Horarios\ClassBLLHorarios\obj\Debug\ClassBLL.D2683389.Up2Date
+C:\Users\totis\OneDrive\Escritorio\Horarios\ClassBLLHorarios\obj\Debug\ClassBLLHorarios.dll
+C:\Users\totis\OneDrive\Escritorio\Horarios\ClassBLLHorarios\obj\Debug\ClassBLLHorarios.pdb
+C:\Users\totis\OneDrive\Escritorio\Horarios\ClassBLLHorarios\bin\Debug\ClassDalSQL.dll
+C:\Users\totis\OneDrive\Escritorio\Horarios\ClassBLLHorarios\bin\Debug\ClassDalSQL.pdb
+C:\Users\totis\OneDrive\Escritorio\Horarios\ClassBLLHorarios\bin\Debug\ClassEntidadesHorarios.dll
+C:\Users\totis\OneDrive\Escritorio\Horarios\ClassBLLHorarios\bin\Debug\ClassEntidadesHorarios.pdb
+C:\Users\Develop2024-i3\Documents\Horarios\ClassBLLHorarios\obj\Debug\ClassBLLHorarios.csproj.AssemblyReference.cache
+C:\Users\Develop2024-i3\Documents\Horarios\ClassBLLHorarios\obj\Debug\ClassBLLHorarios.csproj.CoreCompileInputs.cache
+C:\Users\Develop2024-i3\Documents\Horarios\ClassBLLHorarios\obj\Debug\ClassBLLHorarios.dll
+C:\Users\Develop2024-i3\Documents\Horarios\ClassBLLHorarios\obj\Debug\ClassBLLHorarios.pdb

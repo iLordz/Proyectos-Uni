@@ -1,0 +1,83 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Tienda.MainPage">
+  
+  <ContentPage.Resources>
+    <Color x:Key="ColorEtiquetas">yellow</Color>
+  </ContentPage.Resources>
+
+  <Grid BackgroundColor="Brown"  RadioButtonGroup.GroupName="MayMen">
+    <Grid.RowDefinitions>
+      <RowDefinition Height="auto"></RowDefinition>
+      <RowDefinition Height="auto"></RowDefinition>
+      <RowDefinition Height="auto"></RowDefinition>
+      <RowDefinition Height="auto"></RowDefinition>
+      <RowDefinition Height="auto"></RowDefinition>
+      <RowDefinition Height="auto"></RowDefinition>
+    </Grid.RowDefinitions>
+    <Grid.ColumnDefinitions>
+      <ColumnDefinition Width="115"></ColumnDefinition>
+      <ColumnDefinition Width="auto"></ColumnDefinition>
+      <ColumnDefinition Width="115"></ColumnDefinition>
+    </Grid.ColumnDefinitions>
+    <Picker x:Name="Producto"
+                Title="Seleccione producto"                
+                Grid.Row="0" Grid.Column="1"
+                TextColor="{StaticResource ColorEtiquetas}"
+                FontSize="15"
+                SelectedIndexChanged="Producto_SelectedIndexChanged">
+    </Picker>
+    <Entry x:Name="Cantidad"
+               Placeholder="Capture cantidad"
+               TextColor="{StaticResource ColorEtiquetas}"               
+               Grid.Row="1" Grid.Column="1"
+               FontSize="15">
+    </Entry>
+    <RadioButton x:Name="Mayoreo"
+                     Content="Mayoreo" 
+                     TextColor="{StaticResource ColorEtiquetas}"
+                     Grid.Row="2" Grid.Column="0" IsChecked="{Binding Mayoreo}"
+                     Margin="20,0,0,0"
+                     FontSize="15"                                         
+                     HorizontalOptions="End"/>
+    <Label x:Name="Error"
+               TextColor="{StaticResource ColorEtiquetas}"
+               Grid.Row="2" Grid.Column="1"
+               Padding="15,0,0,0">
+    </Label>
+    <Label Text="Descuento 20%"
+               TextColor="{StaticResource ColorEtiquetas}"
+               Grid.Row="2" Grid.Column="2"
+               Margin="30,0,0,0"
+               FontSize="14" >
+    </Label>
+    <CheckBox  x:Name="Descuento"
+                   Grid.Row="3" Grid.Column="2"                   
+                   HorizontalOptions="Center"/>
+    <RadioButton x:Name="Menudeo"
+                     Content="Menudeo" 
+                     TextColor="{StaticResource ColorEtiquetas}"
+                     Grid.Row="3" Grid.Column="0" 
+                     Margin="5,0,0,0"
+                     FontSize="15"                                         
+                     HorizontalOptions="End"/>
+    <Label x:Name="Total"
+               VerticalTextAlignment="Center"
+               TextColor="{StaticResource ColorEtiquetas}"
+               Grid.Row="4" Grid.Column="1"
+               Margin="5"
+               FontAttributes="Bold">
+    </Label>
+    <Button x:Name="Calcular"
+                Text="Calcular"
+                TextColor="red"
+                FontAttributes="Bold"
+                BackgroundColor="{StaticResource ColorEtiquetas}"                
+                Grid.Row="5" Grid.Column="1"
+                FontSize="13"
+                Clicked="Calcular_Clicked"
+    </Button>
+  </Grid>
+
+</ContentPage>

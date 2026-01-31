@@ -1,0 +1,8 @@
+C:\Users\Desarrollo2023\source\repos\Taller mecanico\ClassDalSQL\obj\Debug\ClassDalSQL.csproj.AssemblyReference.cache
+C:\Users\Desarrollo2023\source\repos\Taller mecanico\ClassDalSQL\obj\Debug\ClassDalSQL.csproj.CoreCompileInputs.cache
+C:\Users\Desarrollo2023\source\repos\Taller mecanico\ClassDalSQL\bin\Debug\ClassDalSQL.dll
+C:\Users\Desarrollo2023\source\repos\Taller mecanico\ClassDalSQL\bin\Debug\ClassDalSQL.pdb
+C:\Users\Desarrollo2023\source\repos\Taller mecanico\ClassDalSQL\bin\Debug\MySql.Data.dll
+C:\Users\Desarrollo2023\source\repos\Taller mecanico\ClassDalSQL\obj\Debug\ClassDal.035EF413.Up2Date
+C:\Users\Desarrollo2023\source\repos\Taller mecanico\ClassDalSQL\obj\Debug\ClassDalSQL.dll
+C:\Users\Desarrollo2023\source\repos\Taller mecanico\ClassDalSQL\obj\Debug\ClassDalSQL.pdb

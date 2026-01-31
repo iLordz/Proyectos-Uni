@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ejemplo de Manipulación de Elementos HTML</title>
+<style>
+  /* Estilos para centrar los elementos y darles un diseño mejorado */
+  body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+  }
+  
+  .container {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  #miElementoID, .miClase {
+    padding: 10px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    margin-bottom: 10px;
+  }
+  
+  #cambiarTextos,#cambiarEstiloBtn {
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+</style>
+</head>
+<body>
+<!-- Contenedor principal -->
+<div class="container">
+  <!-- Elemento con ID -->
+  <div id="miElementoID">Texto original</div>
+
+  <!-- Elemento con Clase -->
+  <div class="miClase">Texto original</div>
+
+  <!-- Botón para ejecutar el cambio -->
+  <button id="cambiarTextos">Cambiar Textos</button>
+
+  <button id="cambiarEstiloBtn">Cambiar Estilo</button>
+</div>
+
+<!-- Incluir el script externo -->
+<script src="Java.js"></script>
+</body>
+</html>

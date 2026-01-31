@@ -1,0 +1,52 @@
+.consolas_videojuegos .container{
+    position: relative;
+    width: 1200px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    grid-gap: 20px;
+}   
+.consolas_videojuegos h2{
+    padding: 15px;
+}
+
+.container .card{
+    width: 100%;
+    background: #ffffff;
+}
+.container .card .img1{
+    position: relative;
+    width: 100%;
+    height: 310px;
+}
+.container .card .img1 img{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+}
+
+.container .card .content{
+    padding: 10px;
+}
+
+.container .card .content .productName h3{
+    font-size: 17px;
+    margin: 5px 0;
+    font-weight: 500;
+}
+.container .card .content .price_rating{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.container .card .content .price_rating h2{
+    font-size: 20px;
+    color: red;
+    font-weight: 500;
+}
+.container .card .content .price_rating .fa{
+    color: #ffd513;
+    cursor: pointer;
+}

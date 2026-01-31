@@ -1,0 +1,2 @@
+E:\5°B Aplicaciones Web para I 4.0\WebMVCDetalles2\obj\Debug\WebMVCDetalles2.csprojAssemblyReference.cache
+E:\5°B Aplicaciones Web para I 4.0\WebMVCDetalles2\obj\Debug\WebMVCDetalles2.csproj.CoreCompileInputs.cache

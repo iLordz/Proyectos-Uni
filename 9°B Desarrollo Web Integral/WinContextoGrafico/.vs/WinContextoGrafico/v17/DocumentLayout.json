@@ -1,0 +1,136 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\9\u00B0B Desarrollo Web Integral\\WinContextoGrafico\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D24DD679-3CFE-4D21-ABDF-6B4A7F8BE4C5}|WinContextoGrafico\\WinContextoGrafico.csproj|D:\\9\u00B0B Desarrollo Web Integral\\WinContextoGrafico\\wincontextografico\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D24DD679-3CFE-4D21-ABDF-6B4A7F8BE4C5}|WinContextoGrafico\\WinContextoGrafico.csproj|solutionrelative:wincontextografico\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FE2DF47-7C37-457C-A4FD-8954E2E0760B}|ClassGDI1\\ClassGDI1.csproj|d:\\9\u00B0b desarrollo web integral\\wincontextografico\\classgdi1\\dibujalistal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FE2DF47-7C37-457C-A4FD-8954E2E0760B}|ClassGDI1\\ClassGDI1.csproj|solutionrelative:classgdi1\\dibujalistal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D24DD679-3CFE-4D21-ABDF-6B4A7F8BE4C5}|WinContextoGrafico\\WinContextoGrafico.csproj|D:\\9\u00B0B Desarrollo Web Integral\\WinContextoGrafico\\wincontextografico\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D24DD679-3CFE-4D21-ABDF-6B4A7F8BE4C5}|WinContextoGrafico\\WinContextoGrafico.csproj|solutionrelative:wincontextografico\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 285,
+          "SelectedChildIndex": 14,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3db98ce8-14f0-4b05-9b6a-b9dbe8fa94ab}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{2d4d7b63-2712-49a6-a309-3ff689de5696}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b38c6cbc-524d-4f30-8a18-936e3104b734}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:11:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{6324226f-61b6-4f28-92ee-18d4b5fe1e48}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e506b91c-c606-466a-90a9-123d1d1e12b3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form3.cs [Design]",
+              "DocumentMoniker": "D:\\9\u00B0B Desarrollo Web Integral\\WinContextoGrafico\\WinContextoGrafico\\Form3.cs",
+              "RelativeDocumentMoniker": "WinContextoGrafico\\Form3.cs",
+              "ToolTip": "D:\\9\u00B0B Desarrollo Web Integral\\WinContextoGrafico\\WinContextoGrafico\\Form3.cs [Design]",
+              "RelativeToolTip": "WinContextoGrafico\\Form3.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-24T14:23:57.665Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DibujaListaL.cs",
+              "DocumentMoniker": "D:\\9\u00B0B Desarrollo Web Integral\\WinContextoGrafico\\ClassGDI1\\DibujaListaL.cs",
+              "RelativeDocumentMoniker": "ClassGDI1\\DibujaListaL.cs",
+              "ToolTip": "D:\\9\u00B0B Desarrollo Web Integral\\WinContextoGrafico\\ClassGDI1\\DibujaListaL.cs",
+              "RelativeToolTip": "ClassGDI1\\DibujaListaL.cs",
+              "ViewState": "AQIAAFUAAAAAAAAAAAAmwD8AAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-24T14:21:24.654Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form3.cs",
+              "DocumentMoniker": "D:\\9\u00B0B Desarrollo Web Integral\\WinContextoGrafico\\WinContextoGrafico\\Form3.cs",
+              "RelativeDocumentMoniker": "WinContextoGrafico\\Form3.cs",
+              "ToolTip": "D:\\9\u00B0B Desarrollo Web Integral\\WinContextoGrafico\\WinContextoGrafico\\Form3.cs",
+              "RelativeToolTip": "WinContextoGrafico\\Form3.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAGAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-24T14:37:52.181Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{131369f2-062d-44a2-8671-91ff31efb4f4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

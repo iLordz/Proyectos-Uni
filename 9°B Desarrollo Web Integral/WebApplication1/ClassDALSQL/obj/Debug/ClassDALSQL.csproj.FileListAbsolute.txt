@@ -1,0 +1,8 @@
+C:\Users\USER\Documents\Visual Studio 2022\WebApplication1\ClassDALSQL\bin\Debug\ClassDALSQL.dll
+C:\Users\USER\Documents\Visual Studio 2022\WebApplication1\ClassDALSQL\bin\Debug\ClassDALSQL.pdb
+C:\Users\USER\Documents\Visual Studio 2022\WebApplication1\ClassDALSQL\bin\Debug\MySql.Data.dll
+C:\Users\USER\Documents\Visual Studio 2022\WebApplication1\ClassDALSQL\obj\Debug\ClassDALSQL.csproj.AssemblyReference.cache
+C:\Users\USER\Documents\Visual Studio 2022\WebApplication1\ClassDALSQL\obj\Debug\ClassDALSQL.csproj.CoreCompileInputs.cache
+C:\Users\USER\Documents\Visual Studio 2022\WebApplication1\ClassDALSQL\obj\Debug\ClassDAL.AA069473.Up2Date
+C:\Users\USER\Documents\Visual Studio 2022\WebApplication1\ClassDALSQL\obj\Debug\ClassDALSQL.dll
+C:\Users\USER\Documents\Visual Studio 2022\WebApplication1\ClassDALSQL\obj\Debug\ClassDALSQL.pdb

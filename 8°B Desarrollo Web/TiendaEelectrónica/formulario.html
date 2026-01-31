@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://getbootstrap.com/docs/5.3/assets/css/docs.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Buscador -->
+    <script src="js/jquery-3.6.0.min.js"></script>
+    <script src="js/datatables.min.js"></script>
+    <!-- Buscador -->
+
+    <!-- Api Captcha -->
+    <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+    <!-- Api Captcha -->
+
+    <title>Registro</title>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Tienda Electrónica</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup"
+                aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                <div class="navbar-nav">
+                    <a class="nav-link" href="index.html">Inicio</a>
+                    <a class="nav-link" href="formulario.html">Registro</a>
+                    <!-- Buscador -->
+                    <input type="search" placeholder="Buscar" id="input-buscar">
+                    <div class="content-search">
+                        <div class="content-table">
+                            <table id="tabla">
+                                <thead>
+                                    <tr>
+                                        <td></td>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><a href="#">Inicio</a></td>
+                                    </tr>
+                                    <tr>
+                                        <td><a href="computadoras.html">Computadoras y Accesorios</a></td>
+                                    </tr>
+                                    <tr>
+                                        <td><a href="telefonos.html">Teléfonos Móviles</a></td>
+                                    </tr>
+                                    <tr>
+                                        <td><a href="camaras.html">Cámaras y Fotografía</a></td>
+                                    </tr>
+                                    <tr>
+                                        <td><a href="audio.html">Audio y Video</a></td>
+                                    </tr>
+                                    <tr>
+                                        <td><a href="juegos.html">Juegos y Consolas</a></td>
+                                    </tr>
+                                    <tr>
+                                        <td><a href="computadoras.html">Computadoras y Accesorios</a></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    <!-- Buscador -->
+                </div>
+            </div>
+        </div>
+    </nav>
+    <ol class="breadcrumb">
+        <li class="breadcrumb-item"> <a href="index.html">Inicio</a></li>
+        <li class="breadcrumb-item"> <a href="#">Registro</a></li>
+    </ol>
+
+    <section id="contenedor">
+        <section id="formulario">
+            <form action="validacion.php" method="post">
+
+                <label for="busqueda">Buscar:</label> <input type="search" name="busqueda" id="busqueda" placeholder="Buscar..." required><input type="submit" value="buscar" class="boton"><br>
+                <label for="miemail">Email: </label><input type="email" name="miemail" id="miemail" placeholder="ejemplo01@outlook.com" required><br>
+                <label for="phone">Teléfono:</label><input type="tel" id="phone" name="phone" placeholder="123-456-89-678" min="8"><br>
+                <label for="myURL">URL: </label><input id="myURL" name="myURL" type="url" list="defaultURLs" placeholder="https://example.com" pattern="https://.*" size="30" required>
+                <datalist id="defaultURLs">
+                    <option value="https://sicea.utpuebla.edu.mx/index.php" label="Sicea">
+                    <option value="http://www.google.com/" label="Google">
+                    <option value="http://www.microsoft.com/" label="Microsoft">
+                    <option value="https://www.mozilla.org/" label="Mozilla">
+                    <option value="http://w3.org/" label="W3C">
+                </datalist>
+                <br>
+                <!-- <small>Format: 123-45-89-678</small><br><br> -->
+                <div class="g-recaptcha" data-sitekey="6LfOKGgpAAAAAH3QaKmdLedXZ7xmzqLvjy3fMFSx" required></div>
+                <input type="submit" value="Enviar" class="boton"> <br>    
+            </form>
+        </section>
+    </section>
+    <footer class="bg-light text-dark pt-5 pb-4">
+        <div class="container text-center text-md-start">
+            <div class="row text-center text-md-start">
+                <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mt-3">
+                    <h5 class="text-uppercase mb-4 font-wight-bold text-primary">Sobre nosotros</h5>
+                    <hr class="mb-4">
+                    <p> En este espacio digital, los visitantes encontrarán una cuidada selección de dispositivos y
+                        accesorios que abarcan diversas categorías tecnológicas. Desde smartphones y computadoras
+                        portátiles hasta dispositivos inteligentes para el hogar, la tienda busca proporcionar una
+                        experiencia de compra completa y satisfactoria para los entusiastas de la tecnología.</p>
+                </div>
+                <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mt-3">
+                    <h5 class="text-uppercase text-primary">FAQ</h5>
+                    <hr class="mb-4">
+                    <p><a href="#" class="text-dark"></a>Políticas</p>
+                    <p><a href="#" class="text-dark"></a>Devoluciones</p>
+                    <p><a href="#" class="text-dark"></a>Preguntas frecuentes</p>
+                </div>
+
+                <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mt-3">
+                    <h5 class="text-uppercase  text-primary">Términos y Condiciones</h5>
+                    <hr class="mb-4">
+                    <p><a href="#" class="text-dark"></a>Información legal</p>
+                    <p><a href="#" class="text-dark"></a>Condiciones de venta</p>
+                </div>
+
+                <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mt-3">
+                    <h5 class="text-uppercase  text-primary">Ofertas especiales</h5>
+                    <hr class="mb-4">
+                    <p><a href="#" class="text-dark"></a>Promociones</p>
+                    <p><a href="#" class="text-dark"></a>Descuentos actuales</p>
+                </div>
+
+                <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mt-3">
+                    <h5 class="text-uppercase  text-primary">Soporte Técnico</h5>
+                    <hr class="mb-4">
+                    <p>ejemplo01@outlook.com</p>
+                    <p>ejemplo02@outlook.com</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- Replace the variables below. -->
+    <script>
+        function onSubmit(token) {
+            document.getElementById("demo-form").submit();
+        } // Use `requestSubmit()` for extra features like browser input validation.
+    </script>
+    <script src="js/buscar.js"></script>
+</body>
+
+</html>

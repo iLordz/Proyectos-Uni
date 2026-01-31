@@ -1,0 +1,18 @@
+C:\Users\Corei3_21\source\repos\ClassPaselista\ClassEquipo_Desarrollo}\bin\Debug\ClassEquipo_Desarrollo}.dll
+C:\Users\Corei3_21\source\repos\ClassPaselista\ClassEquipo_Desarrollo}\bin\Debug\ClassEquipo_Desarrollo}.pdb
+C:\Users\Corei3_21\source\repos\ClassPaselista\ClassEquipo_Desarrollo}\bin\Debug\ClassPaselista.dll
+C:\Users\Corei3_21\source\repos\ClassPaselista\ClassEquipo_Desarrollo}\bin\Debug\ClassPaselista.pdb
+C:\Users\Corei3_21\source\repos\ClassPaselista\ClassEquipo_Desarrollo}\obj\Debug\ClassEquipo_Desarrollo}.csproj.AssemblyReference.cache
+C:\Users\Corei3_21\source\repos\ClassPaselista\ClassEquipo_Desarrollo}\obj\Debug\ClassEquipo_Desarrollo}.csproj.CoreCompileInputs.cache
+C:\Users\Corei3_21\source\repos\ClassPaselista\ClassEquipo_Desarrollo}\obj\Debug\ClassEquipo_Desarrollo}.csproj.CopyComplete
+C:\Users\Corei3_21\source\repos\ClassPaselista\ClassEquipo_Desarrollo}\obj\Debug\ClassEquipo_Desarrollo}.dll
+C:\Users\Corei3_21\source\repos\ClassPaselista\ClassEquipo_Desarrollo}\obj\Debug\ClassEquipo_Desarrollo}.pdb
+D:\9°B Desarrollo Web Integral\ClassPaselista\ClassEquipo_Desarrollo}\bin\Debug\ClassEquipo_Desarrollo}.dll
+D:\9°B Desarrollo Web Integral\ClassPaselista\ClassEquipo_Desarrollo}\bin\Debug\ClassEquipo_Desarrollo}.pdb
+D:\9°B Desarrollo Web Integral\ClassPaselista\ClassEquipo_Desarrollo}\bin\Debug\ClassPaselista.dll
+D:\9°B Desarrollo Web Integral\ClassPaselista\ClassEquipo_Desarrollo}\bin\Debug\ClassPaselista.pdb
+D:\9°B Desarrollo Web Integral\ClassPaselista\ClassEquipo_Desarrollo}\obj\Debug\ClassEquipo_Desarrollo}.csproj.AssemblyReference.cache
+D:\9°B Desarrollo Web Integral\ClassPaselista\ClassEquipo_Desarrollo}\obj\Debug\ClassEquipo_Desarrollo}.csproj.CoreCompileInputs.cache
+D:\9°B Desarrollo Web Integral\ClassPaselista\ClassEquipo_Desarrollo}\obj\Debug\ClassEqu.52D248D9.Up2Date
+D:\9°B Desarrollo Web Integral\ClassPaselista\ClassEquipo_Desarrollo}\obj\Debug\ClassEquipo_Desarrollo}.dll
+D:\9°B Desarrollo Web Integral\ClassPaselista\ClassEquipo_Desarrollo}\obj\Debug\ClassEquipo_Desarrollo}.pdb

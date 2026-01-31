@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script type="text/javascript">
+        var servicio_energia=  {
+                           "Encabezado":[{
+                                   "Nsolicitud": 10,
+                                   "AreaReceptora": 1,
+                                   "Fecha": [{
+                                          "Dia": "07",
+                                          "Mes": "10",
+                                          "Año": "2021"  
+                                        }] 
+                                    }],
+                            "PorMedioDEla": [{
+                                        "ObtenerServicioElectrico":true,
+                                        "ModificarInstalaciones": true
+                                        }]
+                        };
+        document.writeln("<br>Orden de Suministro de Energia</br>");
+                        for(let i=0;i<servicio_energia.Encabezado.length;i++);
+                        document.writeln("<br>")
+                        document.writeln(`<br><b>No. Solicitud</b>:${servicio_energia.Encabezado[i].Nosolicitud}<br>`+""+`<b>Area Receptora</br>:$
+    </script>
+</body>
+</html>

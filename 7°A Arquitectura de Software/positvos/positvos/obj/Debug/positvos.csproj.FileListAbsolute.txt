@@ -1,0 +1,6 @@
+C:\Users\AthlonDev2023\Desktop\positvos\positvos\obj\Debug\positvos.csprojResolveAssemblyReference.cache
+C:\Users\AthlonDev2023\Desktop\positvos\positvos\bin\Debug\positvos.exe.config
+C:\Users\AthlonDev2023\Desktop\positvos\positvos\bin\Debug\positvos.exe
+C:\Users\AthlonDev2023\Desktop\positvos\positvos\bin\Debug\positvos.pdb
+C:\Users\AthlonDev2023\Desktop\positvos\positvos\obj\Debug\positvos.exe
+C:\Users\AthlonDev2023\Desktop\positvos\positvos\obj\Debug\positvos.pdb

@@ -1,0 +1,42 @@
+C:\Webint9B\ClassEquipoDesarrollo\ClassEquipoDesarrollo\bin\Debug\ClassEquipoDesarrollo.dll
+C:\Webint9B\ClassEquipoDesarrollo\ClassEquipoDesarrollo\bin\Debug\ClassEquipoDesarrollo.pdb
+C:\Webint9B\ClassEquipoDesarrollo\ClassEquipoDesarrollo\obj\Debug\ClassEquipoDesarrollo.csproj.AssemblyReference.cache
+C:\Webint9B\ClassEquipoDesarrollo\ClassEquipoDesarrollo\obj\Debug\ClassEquipoDesarrollo.csproj.CoreCompileInputs.cache
+C:\Webint9B\ClassEquipoDesarrollo\ClassEquipoDesarrollo\obj\Debug\ClassEquipoDesarrollo.dll
+C:\Webint9B\ClassEquipoDesarrollo\ClassEquipoDesarrollo\obj\Debug\ClassEquipoDesarrollo.pdb
+C:\Users\Phenom_01_21\Downloads\ClassEquipoDesarrollo\ClassEquipoDesarrollo\bin\Debug\ClassEquipoDesarrollo.dll
+C:\Users\Phenom_01_21\Downloads\ClassEquipoDesarrollo\ClassEquipoDesarrollo\bin\Debug\ClassEquipoDesarrollo.pdb
+C:\Users\Phenom_01_21\Downloads\ClassEquipoDesarrollo\ClassEquipoDesarrollo\obj\Debug\ClassEquipoDesarrollo.csproj.AssemblyReference.cache
+C:\Users\Phenom_01_21\Downloads\ClassEquipoDesarrollo\ClassEquipoDesarrollo\obj\Debug\ClassEquipoDesarrollo.csproj.CoreCompileInputs.cache
+C:\Users\Phenom_01_21\Downloads\ClassEquipoDesarrollo\ClassEquipoDesarrollo\obj\Debug\ClassEquipoDesarrollo.dll
+C:\Users\Phenom_01_21\Downloads\ClassEquipoDesarrollo\ClassEquipoDesarrollo\obj\Debug\ClassEquipoDesarrollo.pdb
+E:\9no\ClassEquipoDesarrollo\ClassEquipoDesarrollo\bin\Debug\ClassEquipoDesarrollo.dll
+E:\9no\ClassEquipoDesarrollo\ClassEquipoDesarrollo\bin\Debug\ClassEquipoDesarrollo.pdb
+E:\9no\ClassEquipoDesarrollo\ClassEquipoDesarrollo\obj\Debug\ClassEquipoDesarrollo.csproj.AssemblyReference.cache
+E:\9no\ClassEquipoDesarrollo\ClassEquipoDesarrollo\obj\Debug\ClassEquipoDesarrollo.csproj.CoreCompileInputs.cache
+E:\9no\ClassEquipoDesarrollo\ClassEquipoDesarrollo\obj\Debug\ClassEquipoDesarrollo.dll
+E:\9no\ClassEquipoDesarrollo\ClassEquipoDesarrollo\obj\Debug\ClassEquipoDesarrollo.pdb
+D:\9no\ClassEquipoDesarrollo\ClassEquipoDesarrollo\bin\Debug\ClassEquipoDesarrollo.dll
+D:\9no\ClassEquipoDesarrollo\ClassEquipoDesarrollo\bin\Debug\ClassEquipoDesarrollo.pdb
+D:\9no\ClassEquipoDesarrollo\ClassEquipoDesarrollo\obj\Debug\ClassEquipoDesarrollo.csproj.AssemblyReference.cache
+D:\9no\ClassEquipoDesarrollo\ClassEquipoDesarrollo\obj\Debug\ClassEquipoDesarrollo.csproj.CoreCompileInputs.cache
+D:\9no\ClassEquipoDesarrollo\ClassEquipoDesarrollo\obj\Debug\ClassEquipoDesarrollo.dll
+D:\9no\ClassEquipoDesarrollo\ClassEquipoDesarrollo\obj\Debug\ClassEquipoDesarrollo.pdb
+C:\Users\gabri\OneDrive\Documentos\9B\DESARROLLO WEB INTEGRAL\ClassEquipoDesarrollo-20240517T225234Z-001\ClassEquipoDesarrollo\ClassEquipoDesarrollo\bin\Debug\ClassEquipoDesarrollo.dll
+C:\Users\gabri\OneDrive\Documentos\9B\DESARROLLO WEB INTEGRAL\ClassEquipoDesarrollo-20240517T225234Z-001\ClassEquipoDesarrollo\ClassEquipoDesarrollo\bin\Debug\ClassEquipoDesarrollo.pdb
+C:\Users\gabri\OneDrive\Documentos\9B\DESARROLLO WEB INTEGRAL\ClassEquipoDesarrollo-20240517T225234Z-001\ClassEquipoDesarrollo\ClassEquipoDesarrollo\obj\Debug\ClassEquipoDesarrollo.csproj.AssemblyReference.cache
+C:\Users\gabri\OneDrive\Documentos\9B\DESARROLLO WEB INTEGRAL\ClassEquipoDesarrollo-20240517T225234Z-001\ClassEquipoDesarrollo\ClassEquipoDesarrollo\obj\Debug\ClassEquipoDesarrollo.csproj.CoreCompileInputs.cache
+C:\Users\gabri\OneDrive\Documentos\9B\DESARROLLO WEB INTEGRAL\ClassEquipoDesarrollo-20240517T225234Z-001\ClassEquipoDesarrollo\ClassEquipoDesarrollo\obj\Debug\ClassEquipoDesarrollo.dll
+C:\Users\gabri\OneDrive\Documentos\9B\DESARROLLO WEB INTEGRAL\ClassEquipoDesarrollo-20240517T225234Z-001\ClassEquipoDesarrollo\ClassEquipoDesarrollo\obj\Debug\ClassEquipoDesarrollo.pdb
+C:\Users\gabri\OneDrive\Documentos\9B\DESARROLLO WEB INTEGRAL\DobleListaLigada\ClassEquipoDesarrollo\ClassEquipoDesarrollo\bin\Debug\ClassEquipoDesarrollo.dll
+C:\Users\gabri\OneDrive\Documentos\9B\DESARROLLO WEB INTEGRAL\DobleListaLigada\ClassEquipoDesarrollo\ClassEquipoDesarrollo\bin\Debug\ClassEquipoDesarrollo.pdb
+C:\Users\gabri\OneDrive\Documentos\9B\DESARROLLO WEB INTEGRAL\DobleListaLigada\ClassEquipoDesarrollo\ClassEquipoDesarrollo\obj\Debug\ClassEquipoDesarrollo.csproj.AssemblyReference.cache
+C:\Users\gabri\OneDrive\Documentos\9B\DESARROLLO WEB INTEGRAL\DobleListaLigada\ClassEquipoDesarrollo\ClassEquipoDesarrollo\obj\Debug\ClassEquipoDesarrollo.csproj.CoreCompileInputs.cache
+C:\Users\gabri\OneDrive\Documentos\9B\DESARROLLO WEB INTEGRAL\DobleListaLigada\ClassEquipoDesarrollo\ClassEquipoDesarrollo\obj\Debug\ClassEquipoDesarrollo.dll
+C:\Users\gabri\OneDrive\Documentos\9B\DESARROLLO WEB INTEGRAL\DobleListaLigada\ClassEquipoDesarrollo\ClassEquipoDesarrollo\obj\Debug\ClassEquipoDesarrollo.pdb
+C:\Webint9B\Rev\DobleListaLigada\ClassEquipoDesarrollo\ClassEquipoDesarrollo\bin\Debug\ClassEquipoDesarrollo.dll
+C:\Webint9B\Rev\DobleListaLigada\ClassEquipoDesarrollo\ClassEquipoDesarrollo\bin\Debug\ClassEquipoDesarrollo.pdb
+C:\Webint9B\Rev\DobleListaLigada\ClassEquipoDesarrollo\ClassEquipoDesarrollo\obj\Debug\ClassEquipoDesarrollo.csproj.AssemblyReference.cache
+C:\Webint9B\Rev\DobleListaLigada\ClassEquipoDesarrollo\ClassEquipoDesarrollo\obj\Debug\ClassEquipoDesarrollo.csproj.CoreCompileInputs.cache
+C:\Webint9B\Rev\DobleListaLigada\ClassEquipoDesarrollo\ClassEquipoDesarrollo\obj\Debug\ClassEquipoDesarrollo.dll
+C:\Webint9B\Rev\DobleListaLigada\ClassEquipoDesarrollo\ClassEquipoDesarrollo\obj\Debug\ClassEquipoDesarrollo.pdb

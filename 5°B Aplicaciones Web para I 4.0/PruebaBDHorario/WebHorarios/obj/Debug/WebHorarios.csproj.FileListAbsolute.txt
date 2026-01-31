@@ -1,0 +1,4 @@
+C:\Users\Desarrollo2023\Documents\WebADO1\PruebaBDHorario\WebHorarios\obj\Debug\WebHorarios.csprojAssemblyReference.cache
+C:\Users\Desarrollo2023\Documents\WebADO1\PruebaBDHorario\WebHorarios\obj\Debug\WebHorarios.csproj.CoreCompileInputs.cache
+E:\5°B Aplicaciones Web\PruebaBDHorario\WebHorarios\obj\Debug\WebHorarios.csprojAssemblyReference.cache
+E:\5°B Aplicaciones Web\PruebaBDHorario\WebHorarios\obj\Debug\WebHorarios.csproj.CoreCompileInputs.cache

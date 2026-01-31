@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="HpSelector.MainPage">
+
+    <StackLayout BackgroundColor="Green">
+        <StackLayout Spacing="20">
+            <Label Text="Hospital Médico La Raza"
+                   TextColor="White"
+                   FontSize="Title"
+                   HorizontalOptions="Center"
+                   VerticalOptions="Center"
+                   FontAttributes="Bold">
+            </Label>
+            <Entry x:Name="MontoH"
+                   Placeholder="Capture Monto"
+                   TextColor="White"
+                   PlaceholderColor="Black"
+                   BackgroundColor="Blue"
+                   HorizontalOptions="FillAndExpand">
+            </Entry>
+            <Picker x:Name="Area"
+                    Title="Seleccione Departamento"
+                    TitleColor="#000000"
+                    TextColor="White"
+                    SelectedIndexChanged="Area_SelectedIndexChanged">
+            </Picker>
+            <Button Text="Calcular"
+                    BackgroundColor="Beige"
+                    HorizontalOptions="FillAndExpand"
+                    Clicked="Calcular_Clik">
+            </Button>
+            <Label Text=""
+                   x:Name="Total"
+                   TextColor="White"
+                   HorizontalOptions="CenterAndExpand">
+            </Label>
+        </StackLayout>
+    </StackLayout>
+
+</ContentPage>

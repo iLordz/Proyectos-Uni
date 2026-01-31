@@ -1,0 +1,6 @@
+C:\Users\USER\Documents\Visual Studio 2022\WebApplication1\ClassEntidades\bin\Debug\ClassEntidades.dll
+C:\Users\USER\Documents\Visual Studio 2022\WebApplication1\ClassEntidades\bin\Debug\ClassEntidades.pdb
+C:\Users\USER\Documents\Visual Studio 2022\WebApplication1\ClassEntidades\obj\Debug\ClassEntidades.csproj.AssemblyReference.cache
+C:\Users\USER\Documents\Visual Studio 2022\WebApplication1\ClassEntidades\obj\Debug\ClassEntidades.csproj.CoreCompileInputs.cache
+C:\Users\USER\Documents\Visual Studio 2022\WebApplication1\ClassEntidades\obj\Debug\ClassEntidades.dll
+C:\Users\USER\Documents\Visual Studio 2022\WebApplication1\ClassEntidades\obj\Debug\ClassEntidades.pdb

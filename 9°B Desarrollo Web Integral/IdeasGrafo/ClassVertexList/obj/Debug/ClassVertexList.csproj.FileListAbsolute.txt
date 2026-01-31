@@ -1,0 +1,6 @@
+D:\9°B Desarrollo Web Integral\IdeasGrafo\ClassVertexList\bin\Debug\ClassVertexList.dll
+D:\9°B Desarrollo Web Integral\IdeasGrafo\ClassVertexList\bin\Debug\ClassVertexList.pdb
+D:\9°B Desarrollo Web Integral\IdeasGrafo\ClassVertexList\obj\Debug\ClassVertexList.csproj.AssemblyReference.cache
+D:\9°B Desarrollo Web Integral\IdeasGrafo\ClassVertexList\obj\Debug\ClassVertexList.csproj.CoreCompileInputs.cache
+D:\9°B Desarrollo Web Integral\IdeasGrafo\ClassVertexList\obj\Debug\ClassVertexList.dll
+D:\9°B Desarrollo Web Integral\IdeasGrafo\ClassVertexList\obj\Debug\ClassVertexList.pdb

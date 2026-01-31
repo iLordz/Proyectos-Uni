@@ -1,0 +1,11 @@
+C:\Users\Desarrollo2023\Documents\Visual Studio 2019\5°B\CapasInventario\ClassEntitiesInventario\bin\Debug\ClassEntitiesInventario.dll
+C:\Users\Desarrollo2023\Documents\Visual Studio 2019\5°B\CapasInventario\ClassEntitiesInventario\bin\Debug\ClassEntitiesInventario.pdb
+C:\Users\Desarrollo2023\Documents\Visual Studio 2019\5°B\CapasInventario\ClassEntitiesInventario\obj\Debug\ClassEntitiesInventario.csprojAssemblyReference.cache
+C:\Users\Desarrollo2023\Documents\Visual Studio 2019\5°B\CapasInventario\ClassEntitiesInventario\obj\Debug\ClassEntitiesInventario.csproj.CoreCompileInputs.cache
+C:\Users\Desarrollo2023\Documents\Visual Studio 2019\5°B\CapasInventario\ClassEntitiesInventario\obj\Debug\ClassEntitiesInventario.dll
+C:\Users\Desarrollo2023\Documents\Visual Studio 2019\5°B\CapasInventario\ClassEntitiesInventario\obj\Debug\ClassEntitiesInventario.pdb
+E:\5°B Aplicaciones Web para I 4.0\CapasInventario\ClassEntitiesInventario\bin\Debug\ClassEntitiesInventario.dll
+E:\5°B Aplicaciones Web para I 4.0\CapasInventario\ClassEntitiesInventario\bin\Debug\ClassEntitiesInventario.pdb
+E:\5°B Aplicaciones Web para I 4.0\CapasInventario\ClassEntitiesInventario\obj\Debug\ClassEntitiesInventario.csproj.CoreCompileInputs.cache
+E:\5°B Aplicaciones Web para I 4.0\CapasInventario\ClassEntitiesInventario\obj\Debug\ClassEntitiesInventario.dll
+E:\5°B Aplicaciones Web para I 4.0\CapasInventario\ClassEntitiesInventario\obj\Debug\ClassEntitiesInventario.pdb

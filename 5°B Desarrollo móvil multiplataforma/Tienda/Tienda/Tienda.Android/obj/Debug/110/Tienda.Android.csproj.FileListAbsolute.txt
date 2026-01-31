@@ -1,0 +1,102 @@
+C:\Tienda\Tienda\Tienda.Android\obj\Debug\110\MonoAndroid,Version=v11.0.AssemblyAttributes.cs
+C:\Tienda\Tienda\Tienda.Android\obj\Debug\110\build.props
+C:\Tienda\Tienda\Tienda.Android\obj\Debug\110\adb.props
+C:\Tienda\Tienda\Tienda.Android\obj\Debug\110\Tienda.Android.csproj.AssemblyReference.cache
+C:\Tienda\Tienda\Tienda.Android\obj\Debug\110\stamp\_BuildLibraryImportsCache.stamp
+C:\Tienda\Tienda\Tienda.Android\obj\Debug\110\res.flag
+C:\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\53\jl\files.cache
+C:\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\54\jl\files.cache
+C:\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\60\jl\files.cache
+C:\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\61\jl\files.cache
+C:\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\62\jl\files.cache
+C:\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\66\jl\files.cache
+C:\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\67\jl\files.cache
+C:\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\68\jl\files.cache
+C:\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\73\jl\files.cache
+C:\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\74\jl\files.cache
+C:\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\78\jl\files.cache
+C:\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\84\jl\files.cache
+C:\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\86\jl\files.cache
+C:\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\87\jl\files.cache
+C:\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\88\jl\files.cache
+C:\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\89\jl\files.cache
+C:\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\90\jl\files.cache
+C:\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\91\jl\files.cache
+C:\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\92\jl\files.cache
+C:\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\94\jl\files.cache
+C:\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\95\jl\files.cache
+C:\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\96\jl\files.cache
+C:\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\97\jl\files.cache
+C:\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\98\jl\files.cache
+C:\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\103\jl\files.cache
+C:\Tienda\Tienda\Tienda.Android\obj\Debug\110\R.txt
+C:\Tienda\Tienda\Tienda.Android\obj\Debug\110\R.cs.flag
+C:\Tienda\Tienda\Tienda.Android\obj\Debug\110\Tienda.Android.csproj.CoreCompileInputs.cache
+F:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\MonoAndroid,Version=v11.0.AssemblyAttributes.cs
+F:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\build.props
+F:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\adb.props
+F:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\Tienda.Android.csproj.AssemblyReference.cache
+F:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\stamp\_BuildLibraryImportsCache.stamp
+F:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\res.flag
+F:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\53\jl\files.cache
+F:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\54\jl\files.cache
+F:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\60\jl\files.cache
+F:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\61\jl\files.cache
+F:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\62\jl\files.cache
+F:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\66\jl\files.cache
+F:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\67\jl\files.cache
+F:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\68\jl\files.cache
+F:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\73\jl\files.cache
+F:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\74\jl\files.cache
+F:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\78\jl\files.cache
+F:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\84\jl\files.cache
+F:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\86\jl\files.cache
+F:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\87\jl\files.cache
+F:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\88\jl\files.cache
+F:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\89\jl\files.cache
+F:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\90\jl\files.cache
+F:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\91\jl\files.cache
+F:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\92\jl\files.cache
+F:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\94\jl\files.cache
+F:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\95\jl\files.cache
+F:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\96\jl\files.cache
+F:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\97\jl\files.cache
+F:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\98\jl\files.cache
+F:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\103\jl\files.cache
+F:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\R.txt
+F:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\R.cs.flag
+F:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\Tienda.Android.csproj.CoreCompileInputs.cache
+D:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\MonoAndroid,Version=v11.0.AssemblyAttributes.cs
+D:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\build.props
+D:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\adb.props
+D:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\Tienda.Android.csproj.AssemblyReference.cache
+D:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\stamp\_BuildLibraryImportsCache.stamp
+D:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\res.flag
+D:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\53\jl\files.cache
+D:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\54\jl\files.cache
+D:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\60\jl\files.cache
+D:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\61\jl\files.cache
+D:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\62\jl\files.cache
+D:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\66\jl\files.cache
+D:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\67\jl\files.cache
+D:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\68\jl\files.cache
+D:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\73\jl\files.cache
+D:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\74\jl\files.cache
+D:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\78\jl\files.cache
+D:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\84\jl\files.cache
+D:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\86\jl\files.cache
+D:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\87\jl\files.cache
+D:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\88\jl\files.cache
+D:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\89\jl\files.cache
+D:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\90\jl\files.cache
+D:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\91\jl\files.cache
+D:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\92\jl\files.cache
+D:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\94\jl\files.cache
+D:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\95\jl\files.cache
+D:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\96\jl\files.cache
+D:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\97\jl\files.cache
+D:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\98\jl\files.cache
+D:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\lp\103\jl\files.cache
+D:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\R.txt
+D:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\R.cs.flag
+D:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda.Android\obj\Debug\110\Tienda.Android.csproj.CoreCompileInputs.cache

@@ -1,0 +1,20 @@
+C:\Tienda\Tienda\Tienda\obj\Debug\netstandard2.0\Tienda.csproj.AssemblyReference.cache
+C:\Tienda\Tienda\Tienda\obj\Debug\netstandard2.0\Tienda.GeneratedMSBuildEditorConfig.editorconfig
+C:\Tienda\Tienda\Tienda\obj\Debug\netstandard2.0\App.xaml.g.cs
+C:\Tienda\Tienda\Tienda\obj\Debug\netstandard2.0\MainPage.xaml.g.cs
+C:\Tienda\Tienda\Tienda\obj\Debug\netstandard2.0\Tienda.AssemblyInfoInputs.cache
+C:\Tienda\Tienda\Tienda\obj\Debug\netstandard2.0\Tienda.AssemblyInfo.cs
+C:\Tienda\Tienda\Tienda\obj\Debug\netstandard2.0\Tienda.csproj.CoreCompileInputs.cache
+C:\Tienda\Tienda\Tienda\obj\Debug\netstandard2.0\Tienda.dll
+C:\Tienda\Tienda\Tienda\obj\Debug\netstandard2.0\refint\Tienda.dll
+C:\Tienda\Tienda\Tienda\obj\Debug\netstandard2.0\Tienda.pdb
+F:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda\obj\Debug\netstandard2.0\Tienda.csproj.AssemblyReference.cache
+F:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda\obj\Debug\netstandard2.0\Tienda.GeneratedMSBuildEditorConfig.editorconfig
+F:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda\obj\Debug\netstandard2.0\Tienda.dll
+F:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda\obj\Debug\netstandard2.0\refint\Tienda.dll
+F:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda\obj\Debug\netstandard2.0\Tienda.pdb
+D:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda\obj\Debug\netstandard2.0\Tienda.csproj.AssemblyReference.cache
+D:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda\obj\Debug\netstandard2.0\Tienda.GeneratedMSBuildEditorConfig.editorconfig
+D:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda\obj\Debug\netstandard2.0\Tienda.dll
+D:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda\obj\Debug\netstandard2.0\refint\Tienda.dll
+D:\5°B Desarrollo móvil multiplataforma\Tienda\Tienda\Tienda\obj\Debug\netstandard2.0\Tienda.pdb

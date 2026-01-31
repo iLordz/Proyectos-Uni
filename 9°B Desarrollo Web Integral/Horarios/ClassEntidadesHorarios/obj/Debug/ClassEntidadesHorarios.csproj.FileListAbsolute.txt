@@ -1,0 +1,12 @@
+C:\Users\totis\OneDrive\Escritorio\Horarios\ClassEntidadesHorarios\bin\Debug\ClassEntidadesHorarios.dll
+C:\Users\totis\OneDrive\Escritorio\Horarios\ClassEntidadesHorarios\bin\Debug\ClassEntidadesHorarios.pdb
+C:\Users\totis\OneDrive\Escritorio\Horarios\ClassEntidadesHorarios\obj\Debug\ClassEntidadesHorarios.csproj.AssemblyReference.cache
+C:\Users\totis\OneDrive\Escritorio\Horarios\ClassEntidadesHorarios\obj\Debug\ClassEntidadesHorarios.csproj.CoreCompileInputs.cache
+C:\Users\totis\OneDrive\Escritorio\Horarios\ClassEntidadesHorarios\obj\Debug\ClassEntidadesHorarios.dll
+C:\Users\totis\OneDrive\Escritorio\Horarios\ClassEntidadesHorarios\obj\Debug\ClassEntidadesHorarios.pdb
+C:\Users\Develop2024-i3\Documents\Horarios\ClassEntidadesHorarios\bin\Debug\ClassEntidadesHorarios.dll
+C:\Users\Develop2024-i3\Documents\Horarios\ClassEntidadesHorarios\bin\Debug\ClassEntidadesHorarios.pdb
+C:\Users\Develop2024-i3\Documents\Horarios\ClassEntidadesHorarios\obj\Debug\ClassEntidadesHorarios.csproj.AssemblyReference.cache
+C:\Users\Develop2024-i3\Documents\Horarios\ClassEntidadesHorarios\obj\Debug\ClassEntidadesHorarios.csproj.CoreCompileInputs.cache
+C:\Users\Develop2024-i3\Documents\Horarios\ClassEntidadesHorarios\obj\Debug\ClassEntidadesHorarios.dll
+C:\Users\Develop2024-i3\Documents\Horarios\ClassEntidadesHorarios\obj\Debug\ClassEntidadesHorarios.pdb

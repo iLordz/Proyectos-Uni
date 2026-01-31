@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="dise/registro.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="total">
+        <div class="header">
+            <img src="img\logo.png" height="150px" width="300px">
+        </div>
+        <div class="registro">
+            <form action="php/registro.php" method="post">
+                <input type="text" name="Nombre" placeholder="Nombre"class="chico"
+                     required> <br>
+                <input type="text" name="Nombre_usuario" placeholder="Nombre_usuario" class="chico" required> <br>
+                <input type="text" name="correo"placeholder="correo "class="chico"
+                     required> <br>
+                <input type="password" name="contraseña" placeholder="contraseña"class="chico"
+                     required> <br>
+                <input type="password" name="confi_contra" placeholder="confi_contra"class="chico"
+                     required> <br>
+                <input action="php/registro.php" type="submit" value="Registrar" name="btn_enviar"> <br>
+            </form>
+        </div>
+
+    </div>
+</body>
+</html>

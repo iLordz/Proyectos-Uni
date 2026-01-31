@@ -1,0 +1,12 @@
+C:\Webint9B\WinContextoGrafico\ClassGDI1\bin\Debug\ClassGDI1.dll
+C:\Webint9B\WinContextoGrafico\ClassGDI1\bin\Debug\ClassGDI1.pdb
+C:\Webint9B\WinContextoGrafico\ClassGDI1\obj\Debug\ClassGDI1.csproj.AssemblyReference.cache
+C:\Webint9B\WinContextoGrafico\ClassGDI1\obj\Debug\ClassGDI1.csproj.CoreCompileInputs.cache
+C:\Webint9B\WinContextoGrafico\ClassGDI1\obj\Debug\ClassGDI1.dll
+C:\Webint9B\WinContextoGrafico\ClassGDI1\obj\Debug\ClassGDI1.pdb
+D:\9°B Desarrollo Web Integral\WinContextoGrafico\ClassGDI1\bin\Debug\ClassGDI1.dll
+D:\9°B Desarrollo Web Integral\WinContextoGrafico\ClassGDI1\bin\Debug\ClassGDI1.pdb
+D:\9°B Desarrollo Web Integral\WinContextoGrafico\ClassGDI1\obj\Debug\ClassGDI1.csproj.AssemblyReference.cache
+D:\9°B Desarrollo Web Integral\WinContextoGrafico\ClassGDI1\obj\Debug\ClassGDI1.csproj.CoreCompileInputs.cache
+D:\9°B Desarrollo Web Integral\WinContextoGrafico\ClassGDI1\obj\Debug\ClassGDI1.dll
+D:\9°B Desarrollo Web Integral\WinContextoGrafico\ClassGDI1\obj\Debug\ClassGDI1.pdb

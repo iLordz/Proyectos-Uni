@@ -1,0 +1,20 @@
+body{
+    background-color: #97725A;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+
+
+.total{
+    margin: 15px;
+    border-radius: 10px;
+    background-color: #c9b09a;
+}
+.registro{
+    text-align: center;
+    font-size: 30px;
+}
+
+.placeholder{
+    border-radius: 20px;
+}

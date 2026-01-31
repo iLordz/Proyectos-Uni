@@ -1,0 +1,205 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\9\u00B0B Desarrollo Web Integral\\IdeasGrafo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D5B28D99-05CB-4576-8FA8-0C95B68B0325}|ClassVertexList\\ClassVertexList.csproj|d:\\9\u00B0b desarrollo web integral\\ideasgrafo\\classvertexlist\\vertice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5B28D99-05CB-4576-8FA8-0C95B68B0325}|ClassVertexList\\ClassVertexList.csproj|solutionrelative:classvertexlist\\vertice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5B28D99-05CB-4576-8FA8-0C95B68B0325}|ClassVertexList\\ClassVertexList.csproj|d:\\9\u00B0b desarrollo web integral\\ideasgrafo\\classvertexlist\\migrafo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5B28D99-05CB-4576-8FA8-0C95B68B0325}|ClassVertexList\\ClassVertexList.csproj|solutionrelative:classvertexlist\\migrafo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A15E3603-D706-4558-AF60-33F7919BDE98}|WebGrafo1\\WebGrafo1.csproj|d:\\9\u00B0b desarrollo web integral\\ideasgrafo\\webgrafo1\\webform1.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{A15E3603-D706-4558-AF60-33F7919BDE98}|WebGrafo1\\WebGrafo1.csproj|solutionrelative:webgrafo1\\webform1.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A15E3603-D706-4558-AF60-33F7919BDE98}|WebGrafo1\\WebGrafo1.csproj|d:\\9\u00B0b desarrollo web integral\\ideasgrafo\\webgrafo1\\webform1.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A15E3603-D706-4558-AF60-33F7919BDE98}|WebGrafo1\\WebGrafo1.csproj|solutionrelative:webgrafo1\\webform1.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5B28D99-05CB-4576-8FA8-0C95B68B0325}|ClassVertexList\\ClassVertexList.csproj|d:\\9\u00B0b desarrollo web integral\\ideasgrafo\\classvertexlist\\listaaristas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5B28D99-05CB-4576-8FA8-0C95B68B0325}|ClassVertexList\\ClassVertexList.csproj|solutionrelative:classvertexlist\\listaaristas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5B28D99-05CB-4576-8FA8-0C95B68B0325}|ClassVertexList\\ClassVertexList.csproj|d:\\9\u00B0b desarrollo web integral\\ideasgrafo\\classvertexlist\\nodolista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5B28D99-05CB-4576-8FA8-0C95B68B0325}|ClassVertexList\\ClassVertexList.csproj|solutionrelative:classvertexlist\\nodolista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5B28D99-05CB-4576-8FA8-0C95B68B0325}|ClassVertexList\\ClassVertexList.csproj|d:\\9\u00B0b desarrollo web integral\\ideasgrafo\\classvertexlist\\ciudad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5B28D99-05CB-4576-8FA8-0C95B68B0325}|ClassVertexList\\ClassVertexList.csproj|solutionrelative:classvertexlist\\ciudad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 285,
+          "SelectedChildIndex": 15,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3db98ce8-14f0-4b05-9b6a-b9dbe8fa94ab}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{2d4d7b63-2712-49a6-a309-3ff689de5696}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b38c6cbc-524d-4f30-8a18-936e3104b734}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:11:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{6324226f-61b6-4f28-92ee-18d4b5fe1e48}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e506b91c-c606-466a-90a9-123d1d1e12b3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WebForm1.aspx.cs",
+              "DocumentMoniker": "D:\\9\u00B0B Desarrollo Web Integral\\IdeasGrafo\\WebGrafo1\\WebForm1.aspx.cs",
+              "RelativeDocumentMoniker": "WebGrafo1\\WebForm1.aspx.cs",
+              "ToolTip": "D:\\9\u00B0B Desarrollo Web Integral\\IdeasGrafo\\WebGrafo1\\WebForm1.aspx.cs",
+              "RelativeToolTip": "WebGrafo1\\WebForm1.aspx.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAiwBQAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-07T14:37:50.385Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "WebForm1.aspx",
+              "DocumentMoniker": "D:\\9\u00B0B Desarrollo Web Integral\\IdeasGrafo\\WebGrafo1\\WebForm1.aspx",
+              "RelativeDocumentMoniker": "WebGrafo1\\WebForm1.aspx",
+              "ToolTip": "D:\\9\u00B0B Desarrollo Web Integral\\IdeasGrafo\\WebGrafo1\\WebForm1.aspx",
+              "RelativeToolTip": "WebGrafo1\\WebForm1.aspx",
+              "LogicalView": "7651a702-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-06-07T14:36:32.423Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Migrafo.cs",
+              "DocumentMoniker": "D:\\9\u00B0B Desarrollo Web Integral\\IdeasGrafo\\ClassVertexList\\Migrafo.cs",
+              "RelativeDocumentMoniker": "ClassVertexList\\Migrafo.cs",
+              "ToolTip": "D:\\9\u00B0B Desarrollo Web Integral\\IdeasGrafo\\ClassVertexList\\Migrafo.cs",
+              "RelativeToolTip": "ClassVertexList\\Migrafo.cs",
+              "ViewState": "AQIAADAAAAAAAAAAAAAmwEYAAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-07T14:15:04.021Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Vertice.cs",
+              "DocumentMoniker": "D:\\9\u00B0B Desarrollo Web Integral\\IdeasGrafo\\ClassVertexList\\Vertice.cs",
+              "RelativeDocumentMoniker": "ClassVertexList\\Vertice.cs",
+              "ToolTip": "D:\\9\u00B0B Desarrollo Web Integral\\IdeasGrafo\\ClassVertexList\\Vertice.cs",
+              "RelativeToolTip": "ClassVertexList\\Vertice.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAUwB0AAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-07T14:07:28.977Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ListaAristas.cs",
+              "DocumentMoniker": "D:\\9\u00B0B Desarrollo Web Integral\\IdeasGrafo\\ClassVertexList\\ListaAristas.cs",
+              "RelativeDocumentMoniker": "ClassVertexList\\ListaAristas.cs",
+              "ToolTip": "D:\\9\u00B0B Desarrollo Web Integral\\IdeasGrafo\\ClassVertexList\\ListaAristas.cs",
+              "RelativeToolTip": "ClassVertexList\\ListaAristas.cs",
+              "ViewState": "AQIAABIAAAAAAAAAAAAowDgAAAAbAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-07T13:58:50.795Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ciudad.cs",
+              "DocumentMoniker": "D:\\9\u00B0B Desarrollo Web Integral\\IdeasGrafo\\ClassVertexList\\ciudad.cs",
+              "RelativeDocumentMoniker": "ClassVertexList\\ciudad.cs",
+              "ToolTip": "D:\\9\u00B0B Desarrollo Web Integral\\IdeasGrafo\\ClassVertexList\\ciudad.cs",
+              "RelativeToolTip": "ClassVertexList\\ciudad.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABcAAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-07T13:34:54.236Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "NodoLista.cs",
+              "DocumentMoniker": "D:\\9\u00B0B Desarrollo Web Integral\\IdeasGrafo\\ClassVertexList\\NodoLista.cs",
+              "RelativeDocumentMoniker": "ClassVertexList\\NodoLista.cs",
+              "ToolTip": "D:\\9\u00B0B Desarrollo Web Integral\\IdeasGrafo\\ClassVertexList\\NodoLista.cs",
+              "RelativeToolTip": "ClassVertexList\\NodoLista.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAAlAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-07T13:31:46.908Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{131369f2-062d-44a2-8671-91ff31efb4f4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

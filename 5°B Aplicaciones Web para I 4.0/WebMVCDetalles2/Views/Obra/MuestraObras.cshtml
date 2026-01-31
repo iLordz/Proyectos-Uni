@@ -1,0 +1,45 @@
+﻿@model IEnumerable<ClassModeloPrueba.Obra>
+
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>MuestraObras</title>
+</head>
+<body>
+    <p>
+        @Html.ActionLink("Create New", "Create")
+    </p>
+    <table class="table">
+        <tr>
+            <th></th>
+        </tr>
+        @{int tot = @ViewBag.total;}
+
+        valor de la variable @tot
+        @{int a = 0;}
+        @(ClassModeloPrueba.Obra[] modelito = (ClassModeloPrueba.Obra[])Model; }
+        @for (a=0; a<tot; a++)
+        {
+            <tr>
+                <td>
+                    @modelito[a].idObra
+                </td>
+                <td>
+                    @modelito[a].Nombre
+                </td>
+                <td>
+                    @Html.ActionLink("Edit", "Edit", new { /* id=item.PrimaryKey */ }) |
+                    @Html.ActionLink("Details", "Details", new { /* id=item.PrimaryKey */ }) |
+                    @Html.ActionLink("Delete", "Delete", new { /* id=item.PrimaryKey */ })
+                </td>
+            </tr>
+        }
+    </table>
+</body>
+</html>

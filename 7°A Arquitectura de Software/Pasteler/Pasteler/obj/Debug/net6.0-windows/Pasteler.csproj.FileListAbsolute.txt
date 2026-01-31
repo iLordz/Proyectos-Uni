@@ -1,0 +1,16 @@
+C:\Users\totis\OneDrive\Escritorio\}\arqui\Pasteler\Pasteler\bin\Debug\net6.0-windows\Pasteler.exe
+C:\Users\totis\OneDrive\Escritorio\}\arqui\Pasteler\Pasteler\bin\Debug\net6.0-windows\Pasteler.deps.json
+C:\Users\totis\OneDrive\Escritorio\}\arqui\Pasteler\Pasteler\bin\Debug\net6.0-windows\Pasteler.runtimeconfig.json
+C:\Users\totis\OneDrive\Escritorio\}\arqui\Pasteler\Pasteler\bin\Debug\net6.0-windows\Pasteler.dll
+C:\Users\totis\OneDrive\Escritorio\}\arqui\Pasteler\Pasteler\bin\Debug\net6.0-windows\Pasteler.pdb
+C:\Users\totis\OneDrive\Escritorio\}\arqui\Pasteler\Pasteler\obj\Debug\net6.0-windows\Pasteler.Form1.resources
+C:\Users\totis\OneDrive\Escritorio\}\arqui\Pasteler\Pasteler\obj\Debug\net6.0-windows\Pasteler.csproj.GenerateResource.cache
+C:\Users\totis\OneDrive\Escritorio\}\arqui\Pasteler\Pasteler\obj\Debug\net6.0-windows\Pasteler.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\totis\OneDrive\Escritorio\}\arqui\Pasteler\Pasteler\obj\Debug\net6.0-windows\Pasteler.AssemblyInfoInputs.cache
+C:\Users\totis\OneDrive\Escritorio\}\arqui\Pasteler\Pasteler\obj\Debug\net6.0-windows\Pasteler.AssemblyInfo.cs
+C:\Users\totis\OneDrive\Escritorio\}\arqui\Pasteler\Pasteler\obj\Debug\net6.0-windows\Pasteler.csproj.CoreCompileInputs.cache
+C:\Users\totis\OneDrive\Escritorio\}\arqui\Pasteler\Pasteler\obj\Debug\net6.0-windows\Pasteler.dll
+C:\Users\totis\OneDrive\Escritorio\}\arqui\Pasteler\Pasteler\obj\Debug\net6.0-windows\refint\Pasteler.dll
+C:\Users\totis\OneDrive\Escritorio\}\arqui\Pasteler\Pasteler\obj\Debug\net6.0-windows\Pasteler.pdb
+C:\Users\totis\OneDrive\Escritorio\}\arqui\Pasteler\Pasteler\obj\Debug\net6.0-windows\Pasteler.genruntimeconfig.cache
+C:\Users\totis\OneDrive\Escritorio\}\arqui\Pasteler\Pasteler\obj\Debug\net6.0-windows\ref\Pasteler.dll

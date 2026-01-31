@@ -1,0 +1,12 @@
+C:\Users\USER\Documents\Visual Studio 2022\WebApplication1\ClassBLLObra\bin\Debug\ClassBLLObra.dll
+C:\Users\USER\Documents\Visual Studio 2022\WebApplication1\ClassBLLObra\bin\Debug\ClassBLLObra.pdb
+C:\Users\USER\Documents\Visual Studio 2022\WebApplication1\ClassBLLObra\bin\Debug\ClassDALSQL.dll
+C:\Users\USER\Documents\Visual Studio 2022\WebApplication1\ClassBLLObra\bin\Debug\ClassEntidades.dll
+C:\Users\USER\Documents\Visual Studio 2022\WebApplication1\ClassBLLObra\bin\Debug\MySql.Data.dll
+C:\Users\USER\Documents\Visual Studio 2022\WebApplication1\ClassBLLObra\bin\Debug\ClassDALSQL.pdb
+C:\Users\USER\Documents\Visual Studio 2022\WebApplication1\ClassBLLObra\bin\Debug\ClassEntidades.pdb
+C:\Users\USER\Documents\Visual Studio 2022\WebApplication1\ClassBLLObra\obj\Debug\ClassBLLObra.csproj.AssemblyReference.cache
+C:\Users\USER\Documents\Visual Studio 2022\WebApplication1\ClassBLLObra\obj\Debug\ClassBLLObra.csproj.CoreCompileInputs.cache
+C:\Users\USER\Documents\Visual Studio 2022\WebApplication1\ClassBLLObra\obj\Debug\ClassBLL.AF1CD064.Up2Date
+C:\Users\USER\Documents\Visual Studio 2022\WebApplication1\ClassBLLObra\obj\Debug\ClassBLLObra.dll
+C:\Users\USER\Documents\Visual Studio 2022\WebApplication1\ClassBLLObra\obj\Debug\ClassBLLObra.pdb

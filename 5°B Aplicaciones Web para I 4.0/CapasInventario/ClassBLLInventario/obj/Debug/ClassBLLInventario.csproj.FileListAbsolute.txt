@@ -1,0 +1,6 @@
+C:\Users\Desarrollo2023\Documents\Visual Studio 2019\5°B\CapasInventario\ClassBLLInventario\bin\Debug\ClassBLLInventario.dll
+C:\Users\Desarrollo2023\Documents\Visual Studio 2019\5°B\CapasInventario\ClassBLLInventario\bin\Debug\ClassBLLInventario.pdb
+C:\Users\Desarrollo2023\Documents\Visual Studio 2019\5°B\CapasInventario\ClassBLLInventario\obj\Debug\ClassBLLInventario.csprojAssemblyReference.cache
+C:\Users\Desarrollo2023\Documents\Visual Studio 2019\5°B\CapasInventario\ClassBLLInventario\obj\Debug\ClassBLLInventario.csproj.CoreCompileInputs.cache
+C:\Users\Desarrollo2023\Documents\Visual Studio 2019\5°B\CapasInventario\ClassBLLInventario\obj\Debug\ClassBLLInventario.dll
+C:\Users\Desarrollo2023\Documents\Visual Studio 2019\5°B\CapasInventario\ClassBLLInventario\obj\Debug\ClassBLLInventario.pdb

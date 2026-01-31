@@ -1,0 +1,15 @@
+C:\Users\Antonio\Documents\Hospital\Hospital\Hospital\bin\Debug\netstandard2.0\Hospital.deps.json
+C:\Users\Antonio\Documents\Hospital\Hospital\Hospital\bin\Debug\netstandard2.0\Hospital.dll
+C:\Users\Antonio\Documents\Hospital\Hospital\Hospital\bin\Debug\netstandard2.0\ref\Hospital.dll
+C:\Users\Antonio\Documents\Hospital\Hospital\Hospital\bin\Debug\netstandard2.0\Hospital.pdb
+C:\Users\Antonio\Documents\Hospital\Hospital\Hospital\obj\Debug\netstandard2.0\Hospital.csproj.AssemblyReference.cache
+C:\Users\Antonio\Documents\Hospital\Hospital\Hospital\obj\Debug\netstandard2.0\Hospital.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Antonio\Documents\Hospital\Hospital\Hospital\obj\Debug\netstandard2.0\App.xaml.g.cs
+C:\Users\Antonio\Documents\Hospital\Hospital\Hospital\obj\Debug\netstandard2.0\MainPage.xaml.g.cs
+C:\Users\Antonio\Documents\Hospital\Hospital\Hospital\obj\Debug\netstandard2.0\Hospital.AssemblyInfoInputs.cache
+C:\Users\Antonio\Documents\Hospital\Hospital\Hospital\obj\Debug\netstandard2.0\Hospital.AssemblyInfo.cs
+C:\Users\Antonio\Documents\Hospital\Hospital\Hospital\obj\Debug\netstandard2.0\Hospital.csproj.CoreCompileInputs.cache
+C:\Users\Antonio\Documents\Hospital\Hospital\Hospital\obj\Debug\netstandard2.0\XamlC.stamp
+C:\Users\Antonio\Documents\Hospital\Hospital\Hospital\obj\Debug\netstandard2.0\Hospital.dll
+C:\Users\Antonio\Documents\Hospital\Hospital\Hospital\obj\Debug\netstandard2.0\ref\Hospital.dll
+C:\Users\Antonio\Documents\Hospital\Hospital\Hospital\obj\Debug\netstandard2.0\Hospital.pdb

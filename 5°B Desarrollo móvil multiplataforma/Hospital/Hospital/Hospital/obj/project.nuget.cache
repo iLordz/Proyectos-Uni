@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "zuy6t9nhNxSY7izyKwebyuc2kiMF/KdJp2D8a8EMo4JLk+S2e22c3YaSuIrBCWIDzjXNJTmJzH6cm8AtZJrXzw==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Antonio\\Documents\\Hospital\\Hospital\\Hospital\\Hospital.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Antonio\\.nuget\\packages\\microsoft.netcore.platforms\\1.1.0\\microsoft.netcore.platforms.1.1.0.nupkg.sha512",
+    "C:\\Users\\Antonio\\.nuget\\packages\\netstandard.library\\2.0.3\\netstandard.library.2.0.3.nupkg.sha512",
+    "C:\\Users\\Antonio\\.nuget\\packages\\system.numerics.vectors\\4.5.0\\system.numerics.vectors.4.5.0.nupkg.sha512",
+    "C:\\Users\\Antonio\\.nuget\\packages\\xamarin.essentials\\1.7.5\\xamarin.essentials.1.7.5.nupkg.sha512",
+    "C:\\Users\\Antonio\\.nuget\\packages\\xamarin.forms\\5.0.0.2578\\xamarin.forms.5.0.0.2578.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,270 @@
+.contenedor{
+    width: 1500px;
+  background: #b4764f;
+  margin: auto;
+  border-radius: 50px;
+}
+
+body{
+    background-color: #9a5833;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.header{
+    border-radius: 30px;
+    background-color: #000000;
+}
+
+.redes{
+    text-align: right ;
+    margin: 10px;
+}
+.redes a{
+    text-decoration: none;
+    
+}
+
+.logo1 {
+    margin: 15px;
+}
+
+.redes1 {
+    border-radius: 25px;
+}
+
+/*footer botones*/
+
+.row1{
+    text-align: center;
+
+}
+
+.col1{
+    width: 350px;
+    display: inline-block;
+    vertical-align: top;
+    padding: 20px;
+    text-align: center;
+    margin: auto;
+}
+
+.col p{
+    color: #ffffff;
+}
+.foot{
+    text-align: center;
+    
+}
+.foot:hover .footer{
+    display: block;
+    text-decoration: none;
+} 
+
+.footer{
+    text-decoration: none;
+    position: absolute;
+    overflow: hidden;
+    /*display: none;*/
+    font-size: 25px; 
+    /*font-family: monospace; */ 
+    text-align: center;
+    color: #885a3a;
+    border-radius: 10px;
+}
+
+/*creadores*/
+.creadores p{
+    display: inline-block;
+    font-size: 25px;
+    color: #885a3a;
+    text-align: center;
+    
+}
+
+.creadores{
+    text-align: justify;
+    
+    display: none;
+    
+}
+
+.footer:hover .creadores{
+    display: block;
+    text-decoration: none;
+    
+} 
+
+.footer a{
+    text-decoration: none;
+    color: rgb(250, 250, 250);
+    display: flex;
+    
+}
+
+
+
+.sabor{
+    background-color: #9a5833;
+    border-radius: 10px;
+    border: 50px;
+    height: 300px;
+    width: 180px;
+    border-radius: 15px ;
+    text-align: center;
+}
+
+/*Menus*/
+.menu{
+    float: right;
+}
+
+li{
+    float:left;
+}
+
+li a:hover{
+    background-color:rgb(0, 0, 0);
+}
+.top{
+    margin-top: 30px;
+    font-size: 30px;
+    
+}
+.menu li{
+    display: inline-block;
+}
+
+.mostrar{
+    position: absolute;
+    overflow: hidden;
+    display: none;
+    background: #a77d54;
+    z-index: 1;
+    border-radius: 15px;
+}
+
+.accion:hover .mostrar{
+    display: block;
+}
+
+.pb{
+    text-align: center;
+    size: 50px;
+}
+.menu ul{
+    display: flex;
+    
+}
+
+.menu a{
+    color: #ffffff;
+    text-decoration: none;
+    padding: 20px; 
+    display: flex;
+    
+}
+
+/*carrusel*/
+.carousel {
+    margin: 40px;
+    background-color: white;
+    width: 95%;
+    padding: 30px;
+    border-radius: 20px;
+    min-height: 500px;
+}
+
+.carousel-indicators {
+    text-align: center;
+}
+
+.carouselExampleIndicators {
+    text-align: center;
+}
+
+.carousel-control-prev-icon{
+    color: #000000;
+}
+ul,li{
+    margin: 10px;
+    padding: 10;
+    list-style: none;
+
+}
+
+ul.slider{
+    position: relative;
+    width: 800px;
+    height: 600px;
+}
+
+ul.slider li{
+    position: absolute;
+    left: 0;
+    top: 0;
+    opacity: 0;
+    width: inherit;
+    height: inherit;
+    background-color: white;
+    transition: opacity .5s;
+}
+
+ul.slider li img{
+   
+    width: 1100px;
+    height: 600px;
+}
+
+ul.slider li:first-child{
+    opacity: 1;
+}
+
+ul.slider li:target{
+    opacity: 1;
+}
+
+/*botones de slider*/
+.botones{
+    margin: 20px;
+    text-decoration: none;
+}
+
+.botones li{
+    display: inline-block;
+    text-decoration: none;
+}
+
+.botones li a{
+    display: inline-block;
+    color: black;
+    text-decoration: none;
+    background-color: gray;
+    padding: 10px;
+    width: 30px;
+    height: 30px;
+    font-size: 25px;
+    border-radius: 100%;
+    
+}
+
+
+/*titulos*/
+
+.titulo{
+    height: 40px;
+    font-size: 30px;
+    margin: 15px;
+    text-align: center;
+    color: rgb(255, 255, 255);
+    border-radius: 15px;
+    background-color: #9a5833;   
+}
+
+.boton {
+    height: 30px;
+    width: 100px;
+    border-radius: 0%;
+    border-radius: 10px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;  
+    font-size: 18px;
+}

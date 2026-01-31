@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\9\u00B0B Desarrollo Web Integral\\ClassPaselista\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D493B074-361D-4424-91C2-71200F13A4F2}|ClassEquipo_Desarrollo}\\ClassEquipo_Desarrollo}.csproj|d:\\9\u00B0b desarrollo web integral\\classpaselista\\classequipo_desarrollo}\\coleccion_dinamica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D493B074-361D-4424-91C2-71200F13A4F2}|ClassEquipo_Desarrollo}\\ClassEquipo_Desarrollo}.csproj|solutionrelative:classequipo_desarrollo}\\coleccion_dinamica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FF00769-D976-4ABE-ADE3-453090FC636B}|ConsolePruebaLinkedList\\ConsolePruebaLinkedList.csproj|d:\\9\u00B0b desarrollo web integral\\classpaselista\\consolepruebalinkedlist\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FF00769-D976-4ABE-ADE3-453090FC636B}|ConsolePruebaLinkedList\\ConsolePruebaLinkedList.csproj|solutionrelative:consolepruebalinkedlist\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D493B074-361D-4424-91C2-71200F13A4F2}|ClassEquipo_Desarrollo}\\ClassEquipo_Desarrollo}.csproj|d:\\9\u00B0b desarrollo web integral\\classpaselista\\classequipo_desarrollo}\\elementodinamico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D493B074-361D-4424-91C2-71200F13A4F2}|ClassEquipo_Desarrollo}\\ClassEquipo_Desarrollo}.csproj|solutionrelative:classequipo_desarrollo}\\elementodinamico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Coleccion_Dinamica.cs",
+              "DocumentMoniker": "D:\\9\u00B0B Desarrollo Web Integral\\ClassPaselista\\ClassEquipo_Desarrollo}\\Coleccion_Dinamica.cs",
+              "RelativeDocumentMoniker": "ClassEquipo_Desarrollo}\\Coleccion_Dinamica.cs",
+              "ToolTip": "D:\\9\u00B0B Desarrollo Web Integral\\ClassPaselista\\ClassEquipo_Desarrollo}\\Coleccion_Dinamica.cs",
+              "RelativeToolTip": "ClassEquipo_Desarrollo}\\Coleccion_Dinamica.cs",
+              "ViewState": "AQIAABYAAAAAAAAAAAAwwDAAAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-17T14:24:17.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\9\u00B0B Desarrollo Web Integral\\ClassPaselista\\ConsolePruebaLinkedList\\Program.cs",
+              "RelativeDocumentMoniker": "ConsolePruebaLinkedList\\Program.cs",
+              "ToolTip": "D:\\9\u00B0B Desarrollo Web Integral\\ClassPaselista\\ConsolePruebaLinkedList\\Program.cs*",
+              "RelativeToolTip": "ConsolePruebaLinkedList\\Program.cs*",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-17T14:03:55.058Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ElementoDinamico.cs",
+              "DocumentMoniker": "D:\\9\u00B0B Desarrollo Web Integral\\ClassPaselista\\ClassEquipo_Desarrollo}\\ElementoDinamico.cs",
+              "RelativeDocumentMoniker": "ClassEquipo_Desarrollo}\\ElementoDinamico.cs",
+              "ToolTip": "D:\\9\u00B0B Desarrollo Web Integral\\ClassPaselista\\ClassEquipo_Desarrollo}\\ElementoDinamico.cs",
+              "RelativeToolTip": "ClassEquipo_Desarrollo}\\ElementoDinamico.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAxAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-17T13:16:14.832Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
